@@ -1,0 +1,16 @@
+{
+  "collection_date": "2026-04-20T22:15:08.324078",
+  "total_documents": 68,
+  "categories": {
+    "crop_diseases": 8,
+    "soil_health": 8,
+    "fertilizer_guides": 10,
+    "planting_calendars": 8,
+    "irrigation_practices": 10,
+    "pest_management": 10,
+    "weather_farming": 8,
+    "market_information": 6
+  },
+  "status": "Complete collection - 68 total documents",
+  "last_updated": "2026-04-20T22:34:11.211158"
+}

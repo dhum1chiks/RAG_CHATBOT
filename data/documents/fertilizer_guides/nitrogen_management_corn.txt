@@ -1,0 +1,33 @@
+# Nitrogen Management for Corn
+
+## Nitrogen Requirements
+Corn has high nitrogen requirements, typically needing 1.0-1.2 pounds of nitrogen per bushel of expected yield.
+
+### Factors Affecting Nitrogen Needs
+- Yield goal: Higher yields require more nitrogen
+- Soil organic matter: Higher OM provides more nitrogen mineralization
+- Previous crop: Legumes provide nitrogen credit
+- Soil type: Sandy soils require higher rates due to leaching
+- Weather conditions: Wet conditions increase nitrogen loss
+
+## Nitrogen Sources
+### Anhydrous Ammonia (82-0-0)
+- Advantages: Lowest cost per unit nitrogen, immediate availability
+- Disadvantages: Requires specialized equipment, safety concerns
+- Application: Fall or spring, inject 6-8 inches deep
+
+### Urea (46-0-0)
+- Advantages: High analysis, easy handling, versatile application
+- Disadvantages: Volatilization losses, requires incorporation
+- Application: Broadcast and incorporate within 3 days
+
+### UAN Solution (28-0-0 or 32-0-0)
+- Advantages: Easy application, can be side-dressed
+- Disadvantages: Lower analysis, requires more storage
+- Application: Broadcast, side-dress, or fertigation
+
+## Application Timing
+- Fall application: Soil temperature below 50°F and falling
+- Spring pre-plant: 2-4 weeks before planting
+- Side-dress application: V4-V8 growth stages
+- Split applications: 30-50% at planting, remainder at side-dress

@@ -1,0 +1,32 @@
+# Spring Planting Schedule - Northern Region (Zones 3-5)
+
+## Critical Dates
+- Last frost: May 15-30
+- Soil workable: April 15-May 1
+- Growing season: 120-140 days
+
+## Cool Season Crops (Plant 2-4 weeks before last frost)
+- Peas: April 1-15
+- Spinach: April 1-15  
+- Lettuce: April 15-May 1
+- Radishes: April 1-30
+- Onions: April 15-May 1
+
+## Warm Season Crops (Plant after last frost)
+- Corn: May 15-June 1
+- Soybeans: May 20-June 10
+- Tomatoes: May 25-June 10
+- Peppers: June 1-15
+- Beans: May 25-June 15
+
+## Soil Preparation
+- Test soil temperature at 4-inch depth
+- Ensure soil moisture is adequate but not waterlogged
+- Complete tillage operations when soil conditions permit
+- Apply pre-plant fertilizers based on soil test results
+
+## Weather Considerations
+- Monitor frost forecasts closely
+- Have row covers or protection ready
+- Adjust planting dates based on seasonal weather patterns
+- Consider microclimates within your area

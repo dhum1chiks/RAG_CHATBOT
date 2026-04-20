@@ -1,0 +1,36 @@
+# Integrated Pest Management Principles
+
+## IPM Philosophy
+Integrated Pest Management (IPM) is an ecosystem-based strategy that focuses on long-term prevention of pests through a combination of techniques.
+
+### Core Principles
+1. Prevention: Primary focus on preventing pest problems
+2. Monitoring: Regular scouting and identification
+3. Thresholds: Economic and aesthetic injury levels
+4. Multiple tactics: Combination of control methods
+5. Evaluation: Assess effectiveness and adjust strategies
+
+## IPM Components
+
+### Cultural Control
+- Crop rotation to break pest life cycles
+- Sanitation to remove pest habitat
+- Planting practices to avoid peak pest periods
+- Resistant or tolerant varieties
+
+### Biological Control
+- Natural enemies: Predators, parasitoids, pathogens
+- Augmentative releases of beneficial organisms
+- Conservation of beneficial insect habitat
+
+### Chemical Control
+- Selective pesticides that preserve beneficials
+- Application timing based on pest biology
+- Resistance management through rotation
+- Integration with other control methods
+
+## Implementation
+- Field history review and risk assessment
+- Monitoring plan establishment
+- Threshold-based treatment decisions
+- Effectiveness evaluation and strategy adjustment

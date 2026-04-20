@@ -1,0 +1,48 @@
+# Soil Testing and Analysis Guide
+
+## Importance of Soil Testing
+Soil testing provides critical information about soil fertility, pH levels, organic matter content, and potential limitations affecting crop production.
+
+### Benefits
+- Optimize fertilizer applications and reduce costs
+- Prevent nutrient deficiencies and toxicities
+- Monitor soil health trends over time
+- Comply with environmental regulations
+- Maximize crop yield and quality potential
+
+## When to Sample Soil
+- **Fall Sampling:** Preferred for most nutrients, stable conditions
+- **Spring Sampling:** Acceptable but avoid wet, cold conditions
+- **Frequency:** Every 2-3 years for established fields
+
+## Sampling Procedures
+### Equipment Needed
+- Soil probe or spade
+- Clean plastic bucket
+- Sample bags or containers
+- Permanent marker for labeling
+
+### Sampling Pattern
+- Grid sampling: 2.5-acre grids for precision agriculture
+- Zone sampling: Based on soil type and management history
+- Composite sampling: 15-20 cores per sample area
+
+### Sampling Depth
+- Routine fertility: 0-6 inches for most crops
+- Deep sampling: 0-24 inches for mobile nutrients
+- Subsoil sampling: 6-24 inches for compaction issues
+
+## Laboratory Analysis
+### Basic Soil Test Package
+- pH: Soil acidity/alkalinity measurement
+- Buffer pH: Lime requirement determination
+- Phosphorus: Available phosphorus levels
+- Potassium: Exchangeable potassium content
+- Organic Matter: Percentage of organic matter
+
+### Interpreting Results
+- Very Low: Severe deficiency likely
+- Low: Deficiency possible, good response expected
+- Medium: Adequate for most crops
+- High: Sufficient for maximum yield
+- Very High: Excess levels, no fertilizer recommended

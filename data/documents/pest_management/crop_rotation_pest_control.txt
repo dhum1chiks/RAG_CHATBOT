@@ -1,0 +1,25 @@
+# Crop Rotation for Pest Control
+
+## Rotation Benefits
+- Break pest life cycles
+- Reduce pest populations
+- Disrupt host relationships
+- Improve soil health
+
+## Planning Considerations
+- Pest host ranges
+- Rotation length requirements
+- Economic factors
+- Soil and climate suitability
+
+## Specific Examples
+- Corn rootworm management
+- Soybean cyst nematode control
+- Disease pressure reduction
+- Weed species management
+
+## Implementation Strategies
+- Field mapping and records
+- Crop sequence planning
+- Monitoring and evaluation
+- Economic optimization

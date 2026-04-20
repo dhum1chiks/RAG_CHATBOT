@@ -1,0 +1,25 @@
+# Seasonal Weather Patterns
+
+## Spring Weather Patterns
+- Temperature variability
+- Frost risk periods
+- Precipitation patterns
+- Planting condition windows
+
+## Summer Weather Patterns
+- Heat stress periods
+- Drought probability
+- Storm frequency
+- Growing degree days
+
+## Fall Weather Patterns
+- First frost dates
+- Harvest conditions
+- Precipitation changes
+- Temperature trends
+
+## Planning Applications
+- Crop selection
+- Planting timing
+- Risk management
+- Resource allocation

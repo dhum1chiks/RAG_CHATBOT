@@ -1,0 +1,121 @@
+{
+  "document_sources": [
+    {
+      "title": "FAO Guide to Plant Disease Management",
+      "url": "https://www.fao.org/3/i2801e/i2801e.pdf",
+      "category": "crop_diseases",
+      "source_authority": "FAO",
+      "description": "Comprehensive guide to identifying and managing plant diseases",
+      "priority": 1
+    },
+    {
+      "title": "FAO Integrated Pest Management Guidelines",
+      "url": "https://www.fao.org/3/a-i3067e.pdf",
+      "category": "pest_management", 
+      "source_authority": "FAO",
+      "description": "Guidelines for sustainable pest management practices",
+      "priority": 1
+    },
+    {
+      "title": "FAO Crop Production Manual",
+      "url": "https://www.fao.org/3/i0158e/i0158e.pdf",
+      "category": "planting_calendars",
+      "source_authority": "FAO", 
+      "description": "Seasonal crop production and planting guidelines",
+      "priority": 1
+    },
+    {
+      "title": "FAO Soil Health Assessment Guide",
+      "url": "https://www.fao.org/3/i6387e/i6387e.pdf",
+      "category": "soil_health",
+      "source_authority": "FAO",
+      "description": "Comprehensive soil health evaluation methods", 
+      "priority": 1
+    },
+    {
+      "title": "FAO Fertilizer Use Guidelines",
+      "url": "https://www.fao.org/3/a-i4009e.pdf",
+      "category": "fertilizer_guides",
+      "source_authority": "FAO",
+      "description": "Best practices for fertilizer application",
+      "priority": 1
+    },
+    {
+      "title": "FAO Irrigation Water Management",
+      "url": "https://www.fao.org/3/t0231e/t0231e.pdf", 
+      "category": "irrigation_practices",
+      "source_authority": "FAO",
+      "description": "Efficient irrigation techniques and water conservation",
+      "priority": 1
+    },
+    {
+      "title": "FAO Climate Change and Agriculture",
+      "url": "https://www.fao.org/3/i3325e/i3325e.pdf",
+      "category": "weather_farming",
+      "source_authority": "FAO",
+      "description": "Climate adaptation strategies for agriculture",
+      "priority": 1
+    },
+    {
+      "title": "USDA Soil Quality Indicators",
+      "url": "https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_053256.pdf",
+      "category": "soil_health",
+      "source_authority": "USDA",
+      "description": "Key indicators for assessing soil quality",
+      "priority": 1
+    },
+    {
+      "title": "USDA Nutrient Management Guide", 
+      "url": "https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_053251.pdf",
+      "category": "fertilizer_guides",
+      "source_authority": "USDA",
+      "description": "Comprehensive nutrient management strategies",
+      "priority": 1
+    },
+    {
+      "title": "USDA Irrigation Guide",
+      "url": "https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_053254.pdf",
+      "category": "irrigation_practices",
+      "source_authority": "USDA",
+      "description": "Irrigation system design and management",
+      "priority": 1
+    }
+  ],
+  "sample_documents": [
+    {
+      "title": "Tomato Disease Management Guide",
+      "category": "crop_diseases",
+      "source_authority": "Agricultural Extension",
+      "description": "Common tomato diseases: identification, prevention, and treatment strategies",
+      "content": "# Tomato Disease Management Guide\n\n## Common Tomato Diseases\n\n### 1. Early Blight (Alternaria solani)\n**Symptoms:** Dark brown spots with concentric rings on older leaves, starting from bottom of plant.\n**Prevention:** Crop rotation, proper spacing, avoid overhead watering.\n**Treatment:** Copper-based fungicides, remove affected leaves.\n\n### 2. Late Blight (Phytophthora infestans)\n**Symptoms:** Water-soaked lesions on leaves, white fuzzy growth on undersides.\n**Prevention:** Resistant varieties, good air circulation, avoid wet conditions.\n**Treatment:** Preventive fungicide applications, destroy infected plants.\n\n### 3. Bacterial Spot (Xanthomonas spp.)\n**Symptoms:** Small dark spots on leaves and fruit, yellow halos around spots.\n**Prevention:** Use certified disease-free seeds, avoid overhead irrigation.\n**Treatment:** Copper sprays, bactericides containing streptomycin.\n\n### 4. Fusarium Wilt (Fusarium oxysporum)\n**Symptoms:** Yellowing and wilting of lower leaves, brown vascular discoloration.\n**Prevention:** Resistant varieties, soil solarization, crop rotation.\n**Treatment:** No chemical cure, remove infected plants, improve soil drainage.\n\n## Integrated Disease Management\n1. **Cultural Practices:** Proper spacing, mulching, pruning\n2. **Biological Control:** Beneficial microorganisms, companion planting\n3. **Chemical Control:** Targeted fungicide applications\n4. **Monitoring:** Regular scouting, weather-based disease forecasting"
+    },
+    {
+      "title": "Corn Soil Health Management",
+      "category": "soil_health", 
+      "source_authority": "Soil Science Society",
+      "description": "Soil health principles and practices for corn production systems",
+      "content": "# Corn Soil Health Management\n\n## Soil Health Indicators for Corn\n\n### Physical Properties\n- **Bulk Density:** Target <1.4 g/cm³ for optimal root growth\n- **Aggregate Stability:** >50% water-stable aggregates\n- **Infiltration Rate:** >1 inch per hour for adequate drainage\n- **Available Water Capacity:** 0.15-0.20 inches per inch of soil\n\n### Chemical Properties\n- **pH:** 6.0-6.8 optimal for corn production\n- **Organic Matter:** Target >3% for Midwest soils\n- **Cation Exchange Capacity:** Indicates nutrient holding capacity\n- **Nutrient Levels:** N-P-K based on soil tests and yield goals\n\n### Biological Properties\n- **Microbial Biomass:** Indicator of soil biological activity\n- **Enzyme Activity:** Measures soil metabolic processes\n- **Earthworm Count:** >10 per cubic foot indicates healthy soil\n- **Root Health:** Mycorrhizal colonization assessment\n\n## Soil Health Management Practices\n\n### Cover Crops\n- **Winter Rye:** Scavenges residual nitrogen, improves soil structure\n- **Crimson Clover:** Fixes nitrogen, adds organic matter\n- **Radishes:** Deep taproot breaks compaction, scavenges nutrients\n\n### Crop Rotation\n- **Corn-Soybean:** Traditional 2-year rotation\n- **Corn-Soybean-Wheat:** 3-year rotation with small grain\n- **Extended Rotations:** Include forages, diverse crops\n\n### Tillage Management\n- **No-Till:** Preserves soil structure, reduces erosion\n- **Strip-Till:** Combines benefits of tillage and no-till\n- **Reduced Tillage:** Minimize soil disturbance\n\n### Nutrient Management\n- **4R Principles:** Right source, rate, time, place\n- **Organic Amendments:** Compost, manure application\n- **Precision Application:** Variable rate technology"
+    },
+    {
+      "title": "Wheat Fertilizer Application Guide",
+      "category": "fertilizer_guides",
+      "source_authority": "Crop Nutrition Institute", 
+      "description": "Comprehensive fertilizer recommendations for wheat production",
+      "content": "# Wheat Fertilizer Application Guide\n\n## Nutrient Requirements\n\n### Nitrogen (N)\n- **Function:** Protein synthesis, chlorophyll formation, vegetative growth\n- **Deficiency Symptoms:** Yellowing of older leaves, stunted growth\n- **Application Rate:** 80-120 lbs N/acre depending on yield goal\n- **Timing:** Split applications - 30% at planting, 70% at tillering\n\n### Phosphorus (P)\n- **Function:** Root development, energy transfer, grain formation\n- **Deficiency Symptoms:** Purple leaf coloration, delayed maturity\n- **Application Rate:** 40-60 lbs P₂O₅/acre based on soil test\n- **Timing:** Apply at or before planting for root uptake\n\n### Potassium (K)\n- **Function:** Water regulation, disease resistance, stalk strength\n- **Deficiency Symptoms:** Leaf edge burn, weak stems, lodging\n- **Application Rate:** 60-80 lbs K₂O/acre based on soil test\n- **Timing:** Fall application or early spring before planting\n\n## Secondary Nutrients\n\n### Sulfur (S)\n- **Application Rate:** 15-25 lbs S/acre\n- **Sources:** Ammonium sulfate, gypsum, elemental sulfur\n- **Timing:** Early spring application for availability during grain fill\n\n### Calcium (Ca) and Magnesium (Mg)\n- **Soil pH Management:** Lime application to maintain pH 6.0-7.0\n- **Dolomitic Lime:** Provides both Ca and Mg\n- **Application:** Based on soil test recommendations\n\n## Micronutrients\n\n### Zinc (Zn)\n- **Critical for:** Enzyme function, protein synthesis\n- **Application:** 1-2 lbs Zn/acre if soil test <1 ppm\n- **Sources:** Zinc sulfate, zinc chelate\n\n### Boron (B)\n- **Critical for:** Cell wall formation, grain development\n- **Application:** 0.5-1.0 lbs B/acre\n- **Caution:** Narrow range between deficiency and toxicity\n\n## Fertilizer Application Methods\n\n### Broadcast Application\n- **Advantages:** Uniform distribution, suitable for large areas\n- **Disadvantages:** Higher rates needed, potential for runoff\n- **Best for:** P and K applications, base nitrogen\n\n### Banded Application\n- **Advantages:** Efficient nutrient use, reduced fixation\n- **Disadvantages:** Requires specialized equipment\n- **Best for:** Starter fertilizers, phosphorus placement\n\n### Foliar Application\n- **Advantages:** Rapid uptake, corrects deficiencies quickly\n- **Disadvantages:** Limited nutrient amounts, weather dependent\n- **Best for:** Micronutrients, late-season corrections"
+    },
+    {
+      "title": "Seasonal Planting Calendar - Midwest Region",
+      "category": "planting_calendars",
+      "source_authority": "Regional Extension Service",
+      "description": "Optimal planting dates and schedules for major crops in the Midwest",
+      "content": "# Seasonal Planting Calendar - Midwest Region\n\n## Spring Planting (March - May)\n\n### Cool Season Crops\n**Planting Window:** Mid-March to Early April\n- **Peas:** Plant when soil can be worked, 2-4 weeks before last frost\n- **Spinach:** Direct seed 4-6 weeks before last frost\n- **Lettuce:** Transplant 2-4 weeks before last frost\n- **Radishes:** Direct seed 4-6 weeks before last frost\n- **Onions:** Plant sets 2-4 weeks before last frost\n\n### Warm Season Crops\n**Planting Window:** Late April to Late May\n- **Corn:** Plant when soil temperature reaches 50°F (10°C)\n- **Soybeans:** Plant when soil temperature reaches 55°F (13°C)\n- **Tomatoes:** Transplant after last frost date\n- **Peppers:** Transplant 2-3 weeks after last frost\n- **Beans:** Direct seed 1-2 weeks after last frost\n\n## Summer Planting (June - August)\n\n### Succession Plantings\n**Every 2-3 weeks for continuous harvest:**\n- **Sweet Corn:** Plant every 2 weeks through July\n- **Bush Beans:** Plant every 3 weeks through mid-July\n- **Lettuce:** Plant in partial shade during hot weather\n- **Radishes:** Quick-growing varieties for fall harvest\n\n### Fall Harvest Crops\n**Plant in July-August:**\n- **Winter Squash:** Plant by early July for fall harvest\n- **Pumpkins:** Plant by mid-July for Halloween harvest\n- **Fall Cabbage:** Transplant in late July\n- **Brussels Sprouts:** Transplant in late July\n\n## Fall Planting (September - October)\n\n### Cool Season Vegetables\n**Plant 10-12 weeks before first hard frost:**\n- **Spinach:** Direct seed in early September\n- **Kale:** Direct seed or transplant in September\n- **Carrots:** Direct seed in late August to early September\n- **Turnips:** Direct seed in early September\n\n### Cover Crops\n**Plant after harvest:**\n- **Winter Rye:** Plant 6-8 weeks before first frost\n- **Crimson Clover:** Plant 8-10 weeks before first frost\n- **Winter Wheat:** Plant in September-October\n\n## Critical Dates by Zone\n\n### Zone 5 (Northern Midwest)\n- **Last Spring Frost:** May 15-30\n- **First Fall Frost:** September 15-30\n- **Growing Season:** 120-140 days\n\n### Zone 6 (Central Midwest)\n- **Last Spring Frost:** April 15-30\n- **First Fall Frost:** October 15-30\n- **Growing Season:** 160-180 days\n\n### Zone 7 (Southern Midwest)\n- **Last Spring Frost:** April 1-15\n- **First Fall Frost:** October 30 - November 15\n- **Growing Season:** 180-200 days\n\n## Soil Temperature Guidelines\n\n### Minimum Soil Temperatures for Germination\n- **Cool Season Crops:** 40-50°F (4-10°C)\n- **Warm Season Crops:** 55-65°F (13-18°C)\n- **Heat-Loving Crops:** 65-75°F (18-24°C)\n\n### Monitoring Tools\n- **Soil Thermometer:** Check at 2-4 inch depth\n- **Weather Services:** Local soil temperature reports\n- **Extension Services:** Regional planting recommendations"
+    },
+    {
+      "title": "Drip Irrigation Best Practices",
+      "category": "irrigation_practices",
+      "source_authority": "Irrigation Association",
+      "description": "Design, installation, and management of drip irrigation systems",
+      "content": "# Drip Irrigation Best Practices\n\n## System Design Principles\n\n### Water Source Assessment\n- **Flow Rate:** Minimum 2-5 GPM for small systems\n- **Water Quality:** Test for pH, salinity, and contaminants\n- **Pressure Requirements:** 15-30 PSI for most drip systems\n- **Filtration Needs:** Screen filters for debris, sand filters for fine particles\n\n### Zone Planning\n- **Crop Grouping:** Similar water requirements in same zone\n- **Slope Considerations:** Pressure compensating emitters on slopes >2%\n- **Soil Type:** Adjust emitter spacing based on soil infiltration rate\n- **Plant Spacing:** Match emitter placement to root zones\n\n## Component Selection\n\n### Emitters\n- **Pressure Compensating:** Maintain uniform flow rates\n- **Self-Flushing:** Reduce clogging in dirty water conditions\n- **Flow Rates:** 0.5-2.0 GPH for most applications\n- **Spacing:** 12-24 inches for vegetables, 18-36 inches for row crops\n\n### Tubing and Fittings\n- **Main Lines:** 1-2 inch PVC or polyethylene\n- **Sub-mains:** 3/4 to 1 inch diameter\n- **Laterals:** 1/2 to 5/8 inch drip tubing\n- **Fittings:** Use barbed fittings for polyethylene, threaded for PVC\n\n### Filtration System\n- **Screen Filters:** 120-200 mesh for clean water sources\n- **Disk Filters:** Self-cleaning options for automated systems\n- **Sand Filters:** For high sediment water sources\n- **Maintenance:** Regular cleaning and replacement schedules\n\n## Installation Guidelines\n\n### Layout and Trenching\n- **Main Line Depth:** 18-24 inches below ground\n- **Lateral Placement:** On soil surface or shallow burial\n- **Slope Management:** Maximum 2% grade for uniform distribution\n- **Access Points:** Install flush valves at system ends\n\n### Connection Procedures\n- **Pressure Testing:** Test all connections at 1.5x operating pressure\n- **Emitter Installation:** Punch holes with proper sizing tool\n- **End Caps:** Secure all line endings to prevent leaks\n- **Valve Boxes:** Protect control valves in underground boxes\n\n## System Management\n\n### Scheduling\n- **Frequency:** Daily applications for sandy soils, 2-3 times weekly for clay\n- **Duration:** Apply 80-100% of daily ET (evapotranspiration)\n- **Timing:** Early morning applications reduce evaporation\n- **Seasonal Adjustments:** Modify based on crop growth stage\n\n### Monitoring\n- **Pressure Gauges:** Install at system head and zone ends\n- **Flow Meters:** Monitor total water usage\n- **Soil Moisture:** Use tensiometers or electronic sensors\n- **Plant Indicators:** Monitor for stress symptoms\n\n### Maintenance Schedule\n\n#### Weekly\n- Check system pressure and flow rates\n- Inspect for leaks or damaged components\n- Clean filters if pressure drop exceeds 5 PSI\n\n#### Monthly\n- Flush all lines to remove sediment buildup\n- Test emitter uniformity across zones\n- Calibrate timers and controllers\n\n#### Seasonally\n- Replace worn emitters and fittings\n- Winterize system in freezing climates\n- Update irrigation schedules for crop changes\n\n## Troubleshooting Common Issues\n\n### Low Pressure\n- **Causes:** Clogged filters, leaks, undersized pipes\n- **Solutions:** Clean/replace filters, repair leaks, upgrade components\n\n### Uneven Water Distribution\n- **Causes:** Pressure variations, clogged emitters, poor design\n- **Solutions:** Install pressure regulators, clean emitters, redesign zones\n\n### High Water Bills\n- **Causes:** Leaks, over-irrigation, system inefficiency\n- **Solutions:** Regular leak detection, adjust schedules, upgrade to smart controllers"
+    }
+  ]
+}

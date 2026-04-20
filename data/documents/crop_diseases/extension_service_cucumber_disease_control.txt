@@ -1,0 +1,22 @@
+# Cucumber Disease Control
+
+## Major Cucumber Diseases
+
+### 1. Downy Mildew (Pseudoperonospora cubensis)
+**Symptoms:** Yellow spots on upper leaf surface, fuzzy growth underneath
+**Management:** Resistant varieties, fungicide applications, good air circulation
+
+### 2. Powdery Mildew (Sphaerotheca fuliginea)
+**Symptoms:** White, powdery growth on leaves
+**Management:** Resistant varieties, sulfur applications, avoid overhead watering
+
+### 3. Bacterial Wilt (Erwinia tracheiphila)
+**Symptoms:** Wilting vines, spread by cucumber beetles
+**Management:** Control cucumber beetles, row covers, resistant varieties
+
+## Prevention Strategies
+- Use certified disease-free seed
+- Implement crop rotation
+- Provide adequate plant spacing
+- Monitor for pest vectors
+- Apply preventive fungicide treatments

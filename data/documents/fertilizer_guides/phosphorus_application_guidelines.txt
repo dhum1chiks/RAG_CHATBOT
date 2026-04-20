@@ -1,0 +1,32 @@
+# Phosphorus Application Guidelines
+
+## Phosphorus in Agriculture
+Phosphorus is essential for root development, energy transfer, and reproductive growth in plants.
+
+### Functions in Plants
+- Root development and establishment
+- Energy storage and transfer (ATP, ADP)
+- Photosynthesis and respiration
+- Seed and fruit development
+- Early plant vigor and maturity
+
+### Deficiency Symptoms
+- Stunted growth and delayed maturity
+- Purple or reddish leaf coloration
+- Poor root development
+- Reduced flowering and seed set
+- Lower crop yields and quality
+
+## Soil Phosphorus Testing
+- Extract available phosphorus using standard methods
+- Interpret results based on crop requirements
+- Consider soil pH effects on availability
+- Account for soil texture and organic matter
+- Test every 2-3 years for monitoring trends
+
+## Application Recommendations
+- Base rates on soil test levels and yield goals
+- Apply 40-80 lbs P2O5/acre for most crops
+- Place near seed or root zone for efficiency
+- Consider starter fertilizer applications
+- Time applications for maximum uptake

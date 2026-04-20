@@ -1,0 +1,25 @@
+# Irrigation Scheduling Methods
+
+## Soil-Based Methods
+- Tensiometer readings
+- Soil moisture sensors
+- Gravimetric sampling
+- Feel and appearance method
+
+## Plant-Based Methods
+- Crop coefficient approach
+- Evapotranspiration calculations
+- Plant stress indicators
+- Growth stage requirements
+
+## Weather-Based Methods
+- Reference evapotranspiration
+- Crop water use models
+- Deficit irrigation strategies
+- Real-time weather data integration
+
+## Technology Integration
+- Automated scheduling systems
+- Remote monitoring capabilities
+- Data logging and analysis
+- Decision support tools

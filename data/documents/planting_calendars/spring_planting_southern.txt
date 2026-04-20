@@ -1,0 +1,32 @@
+# Spring Planting Schedule - Southern Region (Zones 6-8)
+
+## Critical Dates
+- Last frost: March 15-April 15
+- Soil workable: March 1-15
+- Growing season: 180-220 days
+
+## Early Spring Planting (March)
+- Peas: March 1-15
+- Spinach: March 1-31
+- Lettuce: March 1-31
+- Radishes: March 1-31
+- Potatoes: March 15-31
+
+## Late Spring Planting (April-May)
+- Corn: April 1-May 15
+- Soybeans: April 15-May 30
+- Cotton: April 15-May 15
+- Tomatoes: April 15-May 1
+- Peppers: April 20-May 10
+
+## Summer Crops (May-June)
+- Okra: May 1-June 15
+- Sweet potatoes: May 15-June 15
+- Lima beans: May 1-June 30
+- Southern peas: May 15-July 15
+
+## Management Considerations
+- Earlier planting allows for longer growing season
+- Multiple plantings possible for continuous harvest
+- Heat stress becomes factor earlier in season
+- Irrigation planning more critical

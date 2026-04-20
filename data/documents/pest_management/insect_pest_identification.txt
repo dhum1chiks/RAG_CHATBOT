@@ -1,0 +1,25 @@
+# Insect Pest Identification Guide
+
+## Chewing Insects
+- Caterpillars: Leaf damage patterns
+- Beetles: Feeding characteristics
+- Grasshoppers: Defoliation symptoms
+- Cutworms: Stem cutting damage
+
+## Sucking Insects
+- Aphids: Honeydew and sooty mold
+- Thrips: Silver stippling damage
+- Spider mites: Fine webbing
+- Scale insects: Waxy coverings
+
+## Identification Tools
+- Hand lenses and magnification
+- Reference guides and apps
+- Extension service resources
+- Professional diagnostic services
+
+## Damage Assessment
+- Economic thresholds
+- Yield loss estimates
+- Treatment timing
+- Control effectiveness

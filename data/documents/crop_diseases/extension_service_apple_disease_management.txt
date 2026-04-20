@@ -1,0 +1,21 @@
+# Apple Disease Management
+
+## Common Apple Diseases
+
+### 1. Apple Scab (Venturia inaequalis)
+**Symptoms:** Dark, scabby lesions on leaves and fruit
+**Management:** Resistant varieties, fungicide sprays, sanitation
+
+### 2. Fire Blight (Erwinia amylovora)
+**Symptoms:** Blackened, burned appearance of shoots and blossoms
+**Management:** Resistant varieties, copper sprays, pruning infected wood
+
+### 3. Powdery Mildew (Podosphaera leucotricha)
+**Symptoms:** White, powdery growth on leaves and shoots
+**Management:** Resistant varieties, fungicide applications, proper pruning
+
+## Integrated Management
+- Select disease-resistant varieties
+- Implement proper pruning and sanitation
+- Apply fungicides based on disease forecasting
+- Monitor orchards regularly for early detection

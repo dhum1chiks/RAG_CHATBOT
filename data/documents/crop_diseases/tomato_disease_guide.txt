@@ -1,0 +1,31 @@
+# Tomato Disease Management Guide
+
+## Common Tomato Diseases
+
+### 1. Early Blight (Alternaria solani)
+**Symptoms:** Dark brown spots with concentric rings on older leaves, starting from bottom of plant.
+**Prevention:** Crop rotation, proper spacing, avoid overhead watering, remove plant debris
+**Treatment:** Copper-based fungicides, remove affected leaves, use drip irrigation, apply mulch
+
+### 2. Late Blight (Phytophthora infestans)
+**Symptoms:** Water-soaked lesions on leaves, white fuzzy growth on undersides
+**Prevention:** Resistant varieties, good air circulation, avoid poor drainage areas
+**Treatment:** Preventive fungicide applications, destroy infected plants immediately
+
+### 3. Bacterial Spot (Xanthomonas spp.)
+**Symptoms:** Small dark spots on leaves and fruit, yellow halos around spots
+**Prevention:** Certified disease-free seeds, avoid overhead irrigation, sanitize tools
+**Treatment:** Copper sprays during cool weather, remove severely infected plants
+
+### 4. Fusarium Wilt (Fusarium oxysporum)
+**Symptoms:** Yellowing and wilting of lower leaves, brown vascular discoloration
+**Prevention:** Resistant varieties (VF, VFN ratings), soil solarization, crop rotation
+**Treatment:** No chemical cure available, remove infected plants, improve drainage
+
+## Integrated Disease Management
+- Proper spacing: 18-24 inches between plants
+- Mulching: Organic mulch to prevent soil splash
+- Pruning: Remove lower branches for air circulation
+- Sanitation: Clean tools, remove debris, rotate crops
+- Biological control: Beneficial microorganisms, companion planting
+- Chemical control: Preventive applications, fungicide rotation

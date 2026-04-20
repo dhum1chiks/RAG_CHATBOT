@@ -1,0 +1,30 @@
+# Corn Disease Identification Manual
+
+## Major Corn Diseases
+
+### 1. Gray Leaf Spot (Cercospora zeae-maydis)
+**Symptoms:** Rectangular gray to tan lesions between leaf veins on lower leaves
+**Conditions:** High humidity, warm temperatures (80-85°F), extended leaf wetness
+**Management:** Resistant hybrids, crop rotation, tillage, fungicide applications at VT-R1
+
+### 2. Northern Corn Leaf Blight (Exserohilum turcicum)
+**Symptoms:** Large, elliptical gray-green lesions that can girdle entire leaf
+**Conditions:** Moderate temperatures (65-80°F), high humidity, extended dew periods
+**Management:** Resistant hybrids with Ht genes, crop rotation, fungicide applications
+
+### 3. Common Rust (Puccinia sorghi)
+**Symptoms:** Small, oval, cinnamon-brown pustules on both leaf surfaces
+**Conditions:** Cool, moist weather (60-75°F), high humidity
+**Management:** Resistant hybrids, monitor weather conditions, fungicide if severe
+
+### 4. Southern Corn Leaf Blight (Bipolaris maydis)
+**Symptoms:** Small, tan lesions with dark borders, can coalesce to kill leaves
+**Conditions:** Warm, humid conditions (75-85°F), extended leaf wetness
+**Management:** Avoid T-cytoplasm varieties, crop rotation, resistant hybrids
+
+## Disease Scouting Protocol
+- Begin at V6 growth stage, continue weekly through grain fill
+- Walk W or X pattern, examine 5 plants at 10 locations
+- Check upper, middle, and lower leaves
+- Document disease type, severity, and location
+- Apply economic thresholds for treatment decisions

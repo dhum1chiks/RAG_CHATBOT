@@ -1,0 +1,32 @@
+# Fertilizer Calculations and Rates
+
+## Basic Calculations
+
+### Nutrient Content
+- Fertilizer grade shows N-P2O5-K2O percentages
+- Convert P2O5 to P: multiply by 0.44
+- Convert K2O to K: multiply by 0.83
+- Calculate pounds of nutrient per ton of fertilizer
+
+### Application Rate Calculations
+1. Determine nutrient requirement (lbs/acre)
+2. Identify fertilizer nutrient content (%)
+3. Calculate: Rate = Requirement ÷ (% nutrient ÷ 100)
+4. Adjust for application efficiency
+
+### Example Calculation
+- Corn needs 150 lbs N/acre
+- Using 28% UAN solution
+- Rate = 150 ÷ 0.28 = 536 lbs/acre or 64 gallons/acre
+
+## Blending Calculations
+- Determine desired nutrient ratios
+- Calculate individual fertilizer contributions
+- Account for nutrient interactions
+- Verify final blend analysis
+
+## Economic Considerations
+- Calculate cost per unit of nutrient
+- Compare different fertilizer sources
+- Consider application and handling costs
+- Evaluate yield response economics

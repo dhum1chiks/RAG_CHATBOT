@@ -1,0 +1,80 @@
+# Tomato Disease Management Guide
+
+## Common Tomato Diseases
+
+### 1. Early Blight (Alternaria solani)
+**Symptoms:** Dark brown spots with concentric rings on older leaves, starting from bottom of plant.
+**Prevention:** 
+- Crop rotation with non-solanaceous crops
+- Proper plant spacing for air circulation
+- Avoid overhead watering
+- Remove plant debris after harvest
+
+**Treatment:** 
+- Apply copper-based fungicides preventively
+- Remove affected leaves immediately
+- Use drip irrigation to keep foliage dry
+- Apply mulch to prevent soil splash
+
+### 2. Late Blight (Phytophthora infestans)
+**Symptoms:** Water-soaked lesions on leaves, white fuzzy growth on undersides during humid conditions.
+**Prevention:** 
+- Choose resistant varieties when available
+- Ensure good air circulation
+- Avoid planting in areas with poor drainage
+- Monitor weather conditions for blight-favorable periods
+
+**Treatment:** 
+- Apply preventive fungicide applications before symptoms appear
+- Destroy infected plants immediately
+- Do not compost infected material
+- Copper or chlorothalonil-based fungicides
+
+### 3. Bacterial Spot (Xanthomonas spp.)
+**Symptoms:** Small dark spots on leaves and fruit, yellow halos around spots.
+**Prevention:** 
+- Use certified disease-free seeds and transplants
+- Avoid overhead irrigation
+- Sanitize tools between plants
+- Rotate crops for 3-4 years
+
+**Treatment:** 
+- Copper sprays during cool, dry weather
+- Bactericides containing streptomycin where legal
+- Remove severely infected plants
+- Improve air circulation
+
+### 4. Fusarium Wilt (Fusarium oxysporum)
+**Symptoms:** Yellowing and wilting of lower leaves, brown vascular discoloration in stems.
+**Prevention:** 
+- Plant resistant varieties (VF, VFN ratings)
+- Soil solarization in heavily infested areas
+- Crop rotation with non-host crops
+- Improve soil drainage
+
+**Treatment:** 
+- No effective chemical cure available
+- Remove and destroy infected plants
+- Improve soil drainage and structure
+- Consider soil fumigation for severe infestations
+
+## Integrated Disease Management Strategy
+
+### Cultural Practices
+1. **Proper Spacing:** 18-24 inches between plants, 3-4 feet between rows
+2. **Mulching:** Organic mulch to prevent soil splash and retain moisture
+3. **Pruning:** Remove lower branches and suckers for air circulation
+4. **Sanitation:** Clean tools, remove plant debris, rotate crops
+
+### Biological Control
+1. **Beneficial Microorganisms:** Bacillus subtilis, Trichoderma species
+2. **Companion Planting:** Basil, marigolds for natural pest deterrence
+3. **Soil Health:** Maintain beneficial microbial populations
+
+### Chemical Control
+1. **Preventive Applications:** Begin before disease symptoms appear
+2. **Rotation of Fungicides:** Alternate modes of action to prevent resistance
+3. **Weather-Based Timing:** Apply before predicted disease-favorable conditions
+4. **Proper Coverage:** Ensure thorough coverage of all plant surfaces
+
+This comprehensive approach to tomato disease management integrates multiple strategies for effective, sustainable disease control.

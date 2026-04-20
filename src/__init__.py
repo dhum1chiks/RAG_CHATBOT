@@ -1,0 +1,1 @@
+# Smart Farming Assistant - AI-powered agricultural chatbot system

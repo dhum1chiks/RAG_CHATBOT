@@ -1,0 +1,32 @@
+# Pasture and Forage Planting Times
+
+## Cool Season Grasses
+- Tall fescue: August-September or March-April
+- Orchardgrass: August-September or March-April
+- Timothy: August-September or March-April
+- Perennial ryegrass: August-September or March-April
+
+## Warm Season Grasses
+- Bermudagrass: May-June
+- Bahiagrass: April-June
+- Switchgrass: April-May
+- Big bluestem: April-May
+
+## Legumes
+- Alfalfa: August-September or March-April
+- Red clover: August-September or March-April
+- White clover: August-September or March-April
+- Lespedeza: March-May
+
+## Establishment Considerations
+- Seedbed preparation requirements
+- Seeding rates and methods
+- Fertilization at establishment
+- Weed control strategies
+- Grazing management for new stands
+
+## Regional Adaptations
+- Northern regions: Emphasize cool season species
+- Southern regions: Include warm season options
+- Transition zones: Mixed species approach
+- Drought-prone areas: Select drought-tolerant varieties

@@ -1,0 +1,31 @@
+# Wheat Disease Control Strategies
+
+## Major Wheat Diseases
+
+### 1. Stripe Rust (Puccinia striiformis)
+**Symptoms:** Yellow-orange stripes on leaves, parallel to leaf veins
+**Conditions:** Cool, moist weather (50-65°F)
+**Management:** Resistant varieties, fungicide applications, crop rotation
+
+### 2. Leaf Rust (Puccinia triticina)
+**Symptoms:** Small, round, orange pustules scattered on leaves
+**Conditions:** Moderate temperatures (60-70°F), high humidity
+**Management:** Resistant varieties, timely fungicide applications
+
+### 3. Stem Rust (Puccinia graminis)
+**Symptoms:** Large, dark red pustules on stems and leaves
+**Conditions:** Warm temperatures (70-85°F), high humidity
+**Management:** Resistant varieties, eliminate barberry bushes
+
+### 4. Powdery Mildew (Blumeria graminis)
+**Symptoms:** White, powdery growth on leaves and stems
+**Conditions:** Cool, humid conditions with poor air circulation
+**Management:** Resistant varieties, proper plant spacing, fungicides
+
+## Integrated Disease Management
+- Use certified, disease-free seed
+- Plant resistant varieties when available
+- Implement crop rotation with non-host crops
+- Apply fungicides based on disease forecasting models
+- Monitor fields regularly during growing season
+- Manage crop residue to reduce inoculum sources

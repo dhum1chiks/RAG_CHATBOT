@@ -1,0 +1,22 @@
+# Bean Disease Prevention
+
+## Common Bean Diseases
+
+### 1. Anthracnose (Colletotrichum lindemuthianum)
+**Symptoms:** Dark, sunken lesions on pods and stems
+**Management:** Certified seed, crop rotation, fungicide treatments
+
+### 2. Bacterial Blight (Xanthomonas campestris)
+**Symptoms:** Water-soaked lesions with yellow halos
+**Management:** Pathogen-free seed, avoid overhead irrigation, copper sprays
+
+### 3. White Mold (Sclerotinia sclerotiorum)
+**Symptoms:** White, fluffy growth on stems and pods
+**Management:** Wide row spacing, fungicide applications, crop rotation
+
+## Integrated Management
+- Plant certified, disease-free seed
+- Implement 3-4 year crop rotations
+- Avoid working in wet fields
+- Apply fungicides preventively
+- Remove and destroy infected plant debris

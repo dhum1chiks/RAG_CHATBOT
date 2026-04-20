@@ -1,0 +1,1 @@
+# Agricultural tools for CRM, Weather, Price, and Calculator functionality

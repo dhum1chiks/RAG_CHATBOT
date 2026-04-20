@@ -1,0 +1,49 @@
+# Lime Application Guidelines
+
+## Understanding Lime
+
+### Types of Lime
+- Agricultural limestone: Calcium carbonate (CaCO3)
+- Dolomitic limestone: Contains magnesium carbonate
+- Hydrated lime: Quick-acting but more expensive
+- Pelletized lime: Easy application, faster reaction
+
+### Lime Quality Factors
+- Effective Calcium Carbonate Equivalent (ECCE)
+- Particle size and fineness
+- Moisture content
+- Neutralizing value
+
+## Determining Lime Needs
+
+### Soil Testing
+- Buffer pH method most accurate
+- Soil pH indicates current acidity
+- Buffer pH determines lime requirement
+- Consider soil texture and organic matter
+
+### Lime Requirement Calculation
+- Based on buffer pH reading
+- Adjusted for soil type and depth
+- Typical rates: 1-4 tons per acre
+- Consider crop tolerance to acidity
+
+## Application Methods
+
+### Broadcast Application
+- Most common method
+- Uniform distribution across field
+- Requires incorporation for best results
+- Can be applied with spreader trucks
+
+### Incorporation
+- Disk or plow to 6-8 inch depth
+- Improves lime-soil contact
+- Speeds neutralization reaction
+- Essential for maximum effectiveness
+
+## Timing and Management
+- Apply 6-12 months before acid-sensitive crops
+- Fall application preferred for spring crops
+- Retest soil pH every 3-4 years
+- Monitor crop response and soil conditions

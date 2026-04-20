@@ -1,0 +1,34 @@
+# Micronutrient Deficiency Guide
+
+## Essential Micronutrients
+Plants require small amounts of micronutrients for proper growth and development.
+
+### Zinc (Zn)
+- Functions: Enzyme activation, protein synthesis, growth regulation
+- Deficiency: Stunted growth, white bud, delayed maturity
+- Sources: Zinc sulfate, zinc chelate, zinc oxide
+- Application: 1-5 lbs/acre soil application or foliar spray
+
+### Iron (Fe)
+- Functions: Chlorophyll synthesis, electron transport
+- Deficiency: Interveinal chlorosis, white or yellow leaves
+- Sources: Iron sulfate, iron chelate, iron EDDHA
+- Application: Foliar applications most effective
+
+### Manganese (Mn)
+- Functions: Photosynthesis, enzyme activation
+- Deficiency: Interveinal chlorosis, gray speck in oats
+- Sources: Manganese sulfate, manganese chelate
+- Application: 1-2 lbs/acre soil or foliar application
+
+### Boron (B)
+- Functions: Cell wall formation, reproductive development
+- Deficiency: Hollow stem, poor seed set, cracked fruit
+- Sources: Borax, boric acid, solubor
+- Application: 0.5-2 lbs/acre (narrow margin between deficiency and toxicity)
+
+## Diagnosis and Correction
+- Soil and plant tissue testing
+- Visual symptom identification
+- Foliar applications for quick correction
+- Soil applications for long-term management

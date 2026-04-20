@@ -1,0 +1,25 @@
+# Commodity Price Analysis
+
+## Price Factors
+- Supply and demand fundamentals
+- Weather and production impacts
+- Global market influences
+- Government policies
+
+## Analysis Tools
+- Price charts and trends
+- Seasonal patterns
+- Basis relationships
+- Volatility measures
+
+## Marketing Strategies
+- Forward contracting
+- Hedging with futures
+- Storage decisions
+- Timing of sales
+
+## Risk Management
+- Price insurance products
+- Diversification strategies
+- Market timing techniques
+- Financial planning integration

@@ -1,0 +1,42 @@
+# Fertilizer Timing and Placement
+
+## Timing Principles
+Proper timing synchronizes nutrient availability with crop demand periods.
+
+### Growth Stage Considerations
+- Seedling stage: Starter fertilizers near seed
+- Vegetative growth: Nitrogen for leaf and stem development
+- Reproductive stage: Phosphorus and potassium for grain fill
+- Maturity: Reduced nutrient uptake, focus on next crop
+
+### Seasonal Timing
+- Fall applications: Phosphorus, potassium, stable nitrogen forms
+- Spring applications: Nitrogen, sulfur, micronutrients
+- In-season applications: Side-dress nitrogen, foliar nutrients
+- Post-harvest: Soil amendments, organic matter
+
+## Placement Methods
+
+### Broadcast Application
+- Uniform distribution across field surface
+- Suitable for phosphorus and potassium
+- Requires incorporation for efficiency
+- Lower equipment costs and complexity
+
+### Banded Application
+- Concentrated placement near seed or root zone
+- Higher nutrient use efficiency
+- Reduced soil fixation
+- Requires specialized equipment
+
+### Foliar Application
+- Direct application to plant leaves
+- Rapid nutrient uptake
+- Corrects deficiencies quickly
+- Limited to small nutrient amounts
+
+## Efficiency Factors
+- Soil moisture affects nutrient movement
+- Temperature influences microbial activity
+- pH affects nutrient availability
+- Crop growth stage determines uptake capacity

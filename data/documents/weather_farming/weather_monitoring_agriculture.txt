@@ -1,0 +1,44 @@
+# Weather Monitoring for Agriculture
+
+## Importance of Weather Monitoring
+Weather monitoring is essential for agricultural decision-making, affecting planting dates, irrigation scheduling, and pest management.
+
+### Key Weather Parameters
+- Temperature: Air and soil temperatures
+- Precipitation: Rainfall amounts and intensity
+- Humidity: Relative humidity and dew point
+- Wind: Speed and direction
+- Solar radiation: Light intensity and duration
+
+## Weather Monitoring Systems
+
+### On-Farm Weather Stations
+- Temperature and humidity sensors
+- Rain gauge with data logging
+- Wind speed and direction sensors
+- Solar radiation sensor
+- Data logger with wireless transmission
+
+### Regional Weather Networks
+- National Weather Service
+- State climatology offices
+- University extension services
+- Private weather companies
+
+## Weather Data Applications
+
+### Planting Decisions
+- Soil temperature monitoring for germination
+- Precipitation tracking for field operations
+- Frost risk assessment
+- Optimal planting windows
+
+### Irrigation Management
+- Evapotranspiration calculation
+- Precipitation monitoring
+- Water budget management
+
+### Disease and Pest Management
+- Disease forecasting models
+- Pest development predictions
+- Treatment timing optimization

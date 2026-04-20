@@ -1,0 +1,36 @@
+# Cover Crop Planting Calendar
+
+## Fall-Planted Cover Crops
+- Winter rye: September-October
+- Crimson clover: August-September
+- Winter wheat: September-October
+- Austrian winter peas: September
+- Hairy vetch: August-September
+
+## Spring-Planted Cover Crops
+- Oats: March-April
+- Spring peas: March-April
+- Mustard: April-May
+- Buckwheat: May-August
+- Sunflowers: May-June
+
+## Summer Cover Crops
+- Sorghum-sudan: June-July
+- Cowpeas: June-July
+- Soybeans: May-June
+- Millet: June-July
+
+## Species Selection Criteria
+- Climate adaptation and hardiness
+- Soil type and drainage requirements
+- Nitrogen fixation capability (legumes)
+- Root system characteristics
+- Termination method and timing
+
+## Management Calendar
+- August: Plant fall legumes and brassicas
+- September: Plant winter grains and late legumes
+- October: Final planting window for winter hardy species
+- March: Plant spring cover crops
+- April-May: Terminate winter covers before cash crop planting
+- June-July: Plant summer covers after small grain harvest

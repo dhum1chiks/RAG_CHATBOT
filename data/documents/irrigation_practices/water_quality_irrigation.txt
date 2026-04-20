@@ -1,0 +1,25 @@
+# Water Quality for Irrigation
+
+## Water Quality Parameters
+- pH levels (6.5-8.5 optimal)
+- Electrical conductivity (salinity)
+- Sodium adsorption ratio
+- Toxic elements and contaminants
+
+## Testing and Analysis
+- Regular water quality testing
+- Seasonal variation monitoring
+- Laboratory analysis procedures
+- Interpretation of results
+
+## Treatment Options
+- Filtration systems
+- pH adjustment methods
+- Salt management strategies
+- Contamination remediation
+
+## Management Strategies
+- Source water protection
+- Treatment system maintenance
+- Monitoring protocols
+- Emergency response plans

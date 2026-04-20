@@ -1,0 +1,36 @@
+# Soil pH and Nutrient Availability
+
+## Understanding Soil pH
+Soil pH measures the acidity or alkalinity of soil on a scale from 0-14.
+
+### pH Scale
+- Very acidic: <5.0
+- Acidic: 5.0-6.0
+- Slightly acidic: 6.0-6.8
+- Neutral: 6.8-7.2
+- Alkaline: >7.2
+
+### Optimal pH Ranges
+- Most crops: 6.0-7.0
+- Acid-loving plants: 5.0-6.0
+- Alkaline-tolerant crops: 7.0-8.0
+
+## Nutrient Availability
+pH affects the chemical form and availability of nutrients in soil.
+
+### Macronutrients
+- Nitrogen: Available across wide pH range
+- Phosphorus: Most available at pH 6.5-7.0
+- Potassium: Generally available, may be fixed in clay
+- Calcium and Magnesium: More available at higher pH
+
+### Micronutrients
+- Iron, manganese, zinc: More available at lower pH
+- Molybdenum: More available at higher pH
+- Boron: Available across moderate pH range
+
+## pH Management
+- Lime application to raise pH
+- Sulfur application to lower pH
+- Organic matter helps buffer pH changes
+- Regular monitoring prevents extreme levels

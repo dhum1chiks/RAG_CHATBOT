@@ -1,0 +1,65 @@
+# Core FastAPI and WebSocket dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+websockets==12.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+
+# RAG System dependencies
+chromadb==0.4.18
+sentence-transformers==2.2.2
+llama-cpp-python==0.2.20
+
+# External API and HTTP clients
+aiohttp==3.9.1
+httpx==0.25.2
+requests==2.31.0
+
+# Data storage and caching
+sqlite3
+redis==5.0.1
+aioredis==2.0.1
+
+# Data validation and models
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Async and concurrency
+asyncio
+asyncpg==0.29.0
+
+# Text processing and NLP
+nltk==3.8.1
+spacy==3.7.2
+pypdf2==3.0.1
+python-docx==1.1.0
+
+# Utilities and helpers
+python-dateutil==2.8.2
+pytz==2023.3
+psutil==5.9.6
+
+# Security
+cryptography==41.0.8
+bcrypt==4.1.2
+
+# Logging and monitoring
+structlog==23.2.0
+prometheus-client==0.19.0
+
+# Testing dependencies
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+hypothesis==6.92.1
+faker==20.1.0
+
+# Development dependencies
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+pre-commit==3.6.0
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.4.8

@@ -1,0 +1,27 @@
+# Soybean Disease Prevention Guide
+
+## Common Soybean Diseases
+
+### 1. Sudden Death Syndrome (Fusarium virguliforme)
+**Symptoms:** Yellowing between leaf veins, brown root rot
+**Management:** Resistant varieties, avoid compacted soils, crop rotation
+
+### 2. White Mold (Sclerotinia sclerotiorum)
+**Symptoms:** White, fluffy growth on stems, black sclerotia formation
+**Management:** Wide row spacing, avoid excessive nitrogen, fungicide applications
+
+### 3. Brown Stem Rot (Phialophora gregata)
+**Symptoms:** Brown discoloration inside stems, premature yellowing
+**Management:** Resistant varieties, crop rotation, avoid early planting
+
+### 4. Frogeye Leaf Spot (Cercospora sojina)
+**Symptoms:** Circular spots with gray centers and dark borders
+**Management:** Resistant varieties, crop rotation, fungicide seed treatments
+
+## Prevention Strategies
+- Select adapted, disease-resistant varieties
+- Use high-quality, treated seed
+- Implement 2-3 year crop rotations
+- Manage plant populations for good air circulation
+- Scout fields regularly for early detection
+- Apply foliar fungicides when economically justified

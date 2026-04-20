@@ -1,0 +1,31 @@
+# Potato Late Blight Management
+
+## Late Blight (Phytophthora infestans)
+
+### Disease Description
+Late blight is one of the most destructive potato diseases, capable of destroying entire fields within days under favorable conditions.
+
+### Symptoms
+- Water-soaked lesions on leaves that turn brown
+- White, fuzzy growth on undersides of leaves
+- Dark, sunken lesions on tubers
+- Rapid spread throughout field
+
+### Favorable Conditions
+- Cool, wet weather (60-70°F)
+- High humidity (>90%)
+- Extended periods of leaf wetness
+- Dense plant canopies
+
+### Management Strategies
+**Cultural Control:**
+- Plant certified, disease-free seed potatoes
+- Avoid overhead irrigation when possible
+- Provide adequate plant spacing for air circulation
+- Remove volunteer potatoes and nightshade weeds
+
+**Chemical Control:**
+- Apply preventive fungicides before disease development
+- Use protectant fungicides (copper, chlorothalonil)
+- Apply systemic fungicides for curative action
+- Rotate fungicide modes of action to prevent resistance

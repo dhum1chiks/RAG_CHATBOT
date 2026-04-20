@@ -1,0 +1,50 @@
+# Soil Testing and Analysis Guide
+
+## Importance of Soil Testing
+
+Soil testing is the foundation of effective nutrient management and sustainable agriculture. Regular testing provides critical information about soil fertility, pH levels, organic matter content, and potential limitations that affect crop production.
+
+### Benefits of Regular Soil Testing
+- Optimize fertilizer applications and reduce costs
+- Prevent nutrient deficiencies and toxicities
+- Monitor soil health trends over time
+- Comply with environmental regulations
+- Maximize crop yield and quality potential
+
+## When to Sample Soil
+
+### Timing Considerations
+- **Fall Sampling:** Preferred for most nutrients, stable conditions
+- **Spring Sampling:** Acceptable but avoid wet, cold conditions
+- **Avoid:** Frozen soil, extremely wet conditions, recent fertilizer applications
+- **Frequency:** Every 2-3 years for established fields, annually for intensive production
+
+### Seasonal Factors
+- **Temperature:** Soil temperature affects microbial activity and nutrient availability
+- **Moisture:** Consistent moisture levels provide more reliable results
+- **Crop Residue:** Allow time for residue decomposition before sampling
+- **Weather Patterns:** Avoid sampling after heavy rains or during drought stress
+
+## Soil Sampling Procedures
+
+### Equipment Needed
+- Soil probe or spade
+- Clean plastic bucket
+- Sample bags or containers
+- Permanent marker for labeling
+- GPS unit or field map
+- Sampling depth guide
+
+### Sampling Pattern
+1. **Grid Sampling:** 2.5-acre grids for precision agriculture
+2. **Zone Sampling:** Based on soil type, topography, or management history
+3. **Composite Sampling:** 15-20 cores per sample area
+4. **Problem Area Sampling:** Separate samples for unusual areas
+
+### Sampling Depth
+- **Routine Fertility:** 0-6 inches for most crops
+- **Deep Sampling:** 0-24 inches for mobile nutrients (nitrate, sulfate)
+- **Subsoil Sampling:** 6-24 inches for compaction or drainage issues
+- **Pasture/Hay:** 0-4 inches for established perennial crops
+
+This comprehensive guide provides the foundation for effective soil testing programs.

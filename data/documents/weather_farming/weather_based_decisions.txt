@@ -1,0 +1,25 @@
+# Weather-Based Decision Making
+
+## Decision Support Tools
+- Weather forecasting services
+- Agricultural weather models
+- Mobile applications
+- Alert systems
+
+## Application Areas
+- Planting and harvesting
+- Irrigation scheduling
+- Pest management timing
+- Field operation planning
+
+## Risk Management
+- Probability assessments
+- Economic thresholds
+- Insurance considerations
+- Contingency planning
+
+## Technology Integration
+- Automated systems
+- Data analysis
+- Decision algorithms
+- User interfaces

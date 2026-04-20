@@ -1,0 +1,25 @@
+# Pesticide Resistance Management
+
+## Resistance Development
+- Selection pressure factors
+- Genetic basis of resistance
+- Cross-resistance patterns
+- Population dynamics
+
+## Prevention Strategies
+- Mode of action rotation
+- Tank mixing when appropriate
+- Refuge areas maintenance
+- Integrated pest management
+
+## Monitoring and Detection
+- Bioassay procedures
+- Field efficacy testing
+- Resistance documentation
+- Reporting protocols
+
+## Management Response
+- Alternative control methods
+- Resistance mitigation
+- Product stewardship
+- Industry coordination
