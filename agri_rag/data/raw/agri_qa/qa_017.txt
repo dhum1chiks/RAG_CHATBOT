@@ -1,0 +1,39 @@
+# Q: Seed treatment before planting
+
+
+## Seed
+within a seed develops from the zygote and grows within the mother plant to a certain size before growth is halted. The formation of the seed is the defining
+
+
+In botany, a seed is a plant structure containing an embryo and stored nutrients in a protective coat called a testa. More generally, the term seed means anything that can be sown, which may include seed and husk or tuber. Seeds are the product of the ripened ovule, after the embryo sac is fertilized by sperm from pollen, forming a zygote. The embryo within a seed develops from the zygote and grows within the mother plant to a certain size before growth is halted.
+The formation of the seed is the defining part of the process of reproduction in seed plants (spermatophytes). Other plants such as ferns, mosses and liverworts, do not have seeds and use water-dependent means to propagate themselves. Seed plants now dominate biological niches on land, from forests to grasslands both in hot and cold climates.
+In the flowering plants, the ovary ripens into a fruit which contains the seed and serves to disseminate it. Many structures commonly referred to as "seeds" are actually dry fruits. Sunflower seeds are sometimes sold commercially while still enclosed within the hard wall of the fruit, which must be split open to reach the seed. Different groups of plants have other modifications, the so-called stone fruits (such as the peach) have a hardened fruit layer (the endocarp) fused to and surrounding the actual seed. Nuts are the one-seeded, hard-shelled fruit of some plants with an indehiscent seed, such as an acorn or hazelnut.
+
+## Seed treatment
+A seed treatment is a treatment of the seed with either chemical agents or biological or by physical methods, usually done to provide protection to the
+
+
+A seed treatment is a treatment of the seed with either chemical agents or biological or by physical methods, usually done to provide protection to the seed and improve the establishment of healthy crops. Although the term seed treatment is used often and indeed typically to mean seed coating, there are other methods of seed treatment. 
+In agriculture and horticulture, coating of the seed is the process of applying exogenous materials to the seed, also referred to as seed dressing. 
+A seed coating is the layer of material added to the seed, which may or may not contain a "protectant" (biological or chemical pesticide) or biostimulant applied to the seed and some optional color. By the amount of material added, it can be divided into:
+
+A film coating, a layer of thin film applied to the seed typically less than 10% of the mass of the original seed.
+Encrustment, where the applied material is typically 100%–500% of the original seed mass, but the shape is still discernible.
+Pellet, where the applied material is so thick that the seed's original shape is not discernible.
+Seed coating provides the following functions:
+
+For formulations with pesticides, direct application to seeds can be environmentally more friendly, as the amounts used can be very small.
+Color makes treated seed less attractive to birds, and easier to see and clean up in the case of an accidental spillage.
+A thick coating can improve handling, by hand or by seed drill. Thinner coatings may also help with characteristics like flowability.
+Thick coatings may accommodate additional features such as fertilizers, plant hormones, plant-beneficial microbes, and water-retaining polymers.
+Specialist machinery is required to safely and efficiently apply the chemical to the seed. A cement mixer is enough for non-hazardous coating materials. The term "seed dressing" is also used to refer to the process of removing chaff, weed seeds and straw from a seed stock.
+
+
+
+## BBCH-scale
+number or percentage value. Post harvest or storage treatment is coded as 99. Seed treatment before planting is coded as 00. 0: Germination, sprouting, bud
+
+
+The BBCH-scale is used to identify the phenological development stages of plants. BBCH-scales have been developed for a range of crop species where similar growth stages of each plant are given the same code.
+Phenological development stages of plants are used in a number of scientific disciplines (crop physiology, phytopathology, entomology and plant breeding) and in the agriculture industry (risk assessment of pesticides, timing of pesticide application, fertilization, agricultural insurance). The BBCH-scale uses a decimal code system, which is divided into principal and secondary growth stages, and is based on the cereal code system (Zadoks scale) developed by Jan Zadoks.
+The abbreviation BBCH derives from the names of the originally participating stakeholders: "Biologische Bundesanstalt, Bundessortenamt und CHemische Industrie". Allegedly, the abbreviation is said to unofficially represent the four companies that initially sponsored its development; Bayer, BASF, Ciba-Geigy, and Hoechst.

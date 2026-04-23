@@ -1,0 +1,62 @@
+# Phytophthora
+
+Phytophthora (from Greek φυτόν (phytón), "plant" and φθορά (phthorá), "destruction"; "the plant-destroyer") is a genus of plant-damaging oomycetes (water molds), whose member species cause economic losses on crops worldwide, as well as environmental damage in natural ecosystems. The cell wall of Phytophthora is made up of cellulose. The genus was first described by Heinrich Anton de Bary in 1875. Approximately 210 species have been described, although 100–500 undiscovered Phytophthora species are estimated to exist.
+
+
+== Pathogenicity ==
+
+Phytophthora spp. are mostly pathogens of dicotyledons, and many are relatively host-specific parasites. P. cinnamomi, though, infects thousands of species ranging from club mosses, ferns, cycads, conifers, grasses, lilies, to members of many dicotyledonous families. Many species of Phytophthora are plant pathogens of considerable economic importance. P. infestans was the infective agent of the potato blight that caused the Great Famine of Ireland, and still remains the most destructive pathogen of solanaceous crops, including tomato and potato. The soya bean root and stem rot agent, P. sojae, caused longstanding problems for the agricultural industry. In general, plant diseases caused by this genus are difficult to control chemically, thus the growth of resistant cultivars is the main management strategy. Other important Phytophthora diseases are:
+
+P. agathidicida—causes collar-rot on New Zealand kauri (Agathis australis), New Zealand's most voluminous tree, an otherwise successful survivor of the Jurassic
+P. cactorum—causes rhododendron root rot affecting rhododendrons, azaleas, and orchids, and causes bleeding canker in hardwood trees
+P. capsici—infects Cucurbitaceae fruits, such as cucumbers and squash
+P. cinnamomi—causes cinnamon root rot affecting forest and fruit trees, and woody ornamentals including arborvitaee, azalea, Chamaecyparis, dogwood, forsythia, Fraser fir, hemlock, Japanese holly, juniper, Pieris, rhododendron, Taxus, white pine, American chestnut and Australian woody plants, especially eucalypt and banksia.
+P. citricola—causes root rot and stem cankers in citrus trees
+P. fragariae—causes red root rot affecting strawberries
+P. infestans causes the serious disease known as potato (late) blight: responsible for the Great Famine of Ireland.
+P. kernoviae—pathogen of beech and rhododendron, also occurring on other trees and shrubs including oak, and holm oak. First seen in Cornwall, UK, in 2003.
+P. lateralis—causes cedar root disease in Port Orford cedar trees
+P. megakarya—one of the cocoa black pod disease species, is invasive and probably responsible for the greatest cocoa crop loss in Africa
+P. multivora—discovered in analysis of isolates with P. cinnamomi dieback infections of tuart forests of Southwest Australia, which were previously diagnosed as P. citricola. The species was found occurring on many other taxa, so named multivora.
+P. nicotianae—infects tobacco and onions
+P. palmivora—causes fruit rot in coconuts and betel nuts
+P. quercina—causes oak death
+P. ramorum—infects over 60 plant genera and over 100 host species; causes sudden oak death
+P. sojae—causes soybean root rot
+Research beginning in the 1990s placed some of the responsibility for European forest die-back on the activity of imported Asian Phytophthoras.
+In 2019, scientists in Connecticut were conducting experiments testing various methods to grow healthier Fraser trees when they accidentally discovered a new species of Phytophthora, which they called P. abietivora. The fact that these scientists so readily discovered a new species further suggests that there could be many more species waiting to be discovered.
+
+
+== Reproduction ==
+Phytophthora species may reproduce sexually or asexually. In many species, sexual structures have never been observed, or have only been observed in laboratory matings. In homothallic species, sexual structures occur in single culture. Heterothallic species have mating strains, designated as A1 and A2. When mated, antheridia introduce gametes into oogonia, either by the oogonium passing through the antheridium (amphigyny) or by the antheridium attaching to the proximal (lower) half of the oogonium (paragyny), and the union producing oospores. Like animals, but not like most true fungi, meiosis is gametic, and somatic nuclei are diploid.
+Asexual (mitotic) spore types are chlamydospores, and sporangia which produce zoospores. Chlamydospores are usually spherical and pigmented, and may have a thickened cell wall to aid in their role as a survival structure. Sporangia may be retained by the subtending hyphae (noncaducous) or be shed readily by wind or water tension (caducous) acting as dispersal structures. Also, sporangia may release zoospores, which have two unlike flagella which they use to swim towards a host plant.
+Zoospores (and zoospores of Pythium, also in the Peronosporales) recognize not only hosts but particular locations on hosts. Phytophthora zoospores recognize and attach to specific root surface regions. This is a high degree of specificity at an early stage of cell development.
+
+
+== Evolution and resemblance to fungi ==
+Phytophthora is sometimes referred to as a fungus-like organism, but it is classified under a different clade altogether: SAR supergroup (Harosa) (also under Stramenopila and previously under Chromista). This is a good example of convergent evolution: Phytophthora is morphologically very similar to true fungi yet its evolutionary history is completely distinct. In contrast to fungi, SAR supergroup is more closely related to plants than to animals. Whereas fungal cell walls are made primarily of chitin, Phytophthora cell walls are constructed mostly of cellulose. Ploidy levels are different between these two groups; Phytophthora species have diploid (paired) chromosomes in the vegetative (growing, nonreproductive) stage of life, whereas fungi are almost always haploid in this stage. Biochemical pathways also differ, notably the highly conserved lysine synthesis path..
+
+
+== Species ==
+The NCBI lists:
+
+
+== References ==
+
+
+== Further reading ==
+Lucas, J.A. et al. (eds.) (1991) Phytophthora based n a symposium held at Trinity College, Dublin, Ireland September 1200. British Mycologic l Society, Cambridge University Press, Cambridge, UK, ISBN 0-521-40080-5;
+Erwin, Donald C. and Ribe ro, Olaf K. (1996) Phytophthora Diseases Worldwide American Phytopathological Society Press, St Paul, Minnesota, ISBN 0-89054-212-0
+Erwin, Donald C. (1983) Phytophthora: its biology, ta onomy, ecology, and pathology American Phytopathological Society Press, St. Paul, Minnesota, ISBN 0-89054-050-0
+"APHIS List of Regulated Hosts and Plants Associated with Phytophthora ram rum" U.S. Animal and Plant Health Inspection Services
+"Dieback" Department of Env Archived 2007-09-14 at the Wayback Machine ronment and Conservation, Western Australia Archived 2007-09-14 at the Wayback Machine
+Lamour, Kurt (2013). Lamour, K. (ed.). Phytophthora: A Global Perspective. CABI Plant Protection Series. CABI (Centre for Agriculture and Bioscience International). pp. xi+244. doi:10.1079/9781780640938.0000. ISBN 9781780640938. LCCN 2012042152. 978-1-78064-093-8.
+
+
+== External links ==
+
+Goodwin, Stephn B. (January 2001) "Phytophthora Bibliography" Purdue University
+Abbey, Tim (2005) "Pytophthora Dieback and Root Rot" College of Agriculture and Natural Resources, University of Con ecticut
+"Phytophthora Canker – Identification, Biology and Management" Bartlett TreeExperts Online Resource Library
+"Phytophthora Root Rot – Identification, Biology andManagement" Bartlett Tree Experts Online Resource Library
+Dieback Working Group – Western Australia

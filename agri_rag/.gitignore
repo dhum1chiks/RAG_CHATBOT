@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+scrape.log
+crm_data.json
+
+# Node
+node_modules/
+frontend/dist/
+scraper/node_modules/
+
+# Data (large generated files)
+data/chroma_db/
+data/chroma_db_backup/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db

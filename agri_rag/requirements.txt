@@ -1,0 +1,15 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+chromadb==0.4.15
+sentence-transformers==5.4.1
+networkx==3.2.1
+torch==2.11.0
+transformers==4.57.6
+ollama==0.1.7
+python-multipart==0.0.6
+slowapi==0.1.9
+python-dotenv==1.2.2
+tqdm==4.66.1
+pypdf>=4.0.0
+ddgs>=9.0.0
