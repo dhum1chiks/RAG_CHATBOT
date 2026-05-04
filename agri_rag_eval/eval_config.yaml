@@ -1,0 +1,37 @@
+# AgriRAG Evaluation Configuration
+# ──────────────────────────────────
+# Set AGRI_RAG_EVAL_API_KEY env var to override api_key below.
+# Set AGRI_RAG_EVAL_CODE_DIR env var to override agrirag_code_dir.
+
+api_base_url: "http://localhost:8001"
+
+# The API key must match AGRI_RAG_API_KEY set in the backend's .env
+api_key: "J3YMOgU17l-Jk8qJHau2aCzhG4ISLvFALfZDb9wLHVk"
+
+# Timeout for each HTTP request to the backend
+request_timeout_s: 90
+
+# Point this to the agri_rag package root so evaluators can import
+# HybridRAG, weather_service, and web_search_service directly.
+# Leave empty ("") to skip all local-import features (RAGAS, direct tool tests).
+agrirag_code_dir: "/home/adbul-rehman/Desktop/NLP4/agri_rag"
+
+# Path to the JSONL / JSON datasets (relative to this file)
+dataset_dir: "eval/datasets"
+
+# LLM judge — uses local Ollama by default (no API key needed).
+# To use a cloud model, set judge_provider: "openai" and provide a key.
+judge_provider: "ollama"
+judge_model: "qwen2.5:0.5b"
+judge_api_key: ""
+
+# Where to write reports/report.{json,md}
+report_dir: "reports"
+
+# Load test settings (used by Locust, not run_all.py directly)
+load_test:
+  enabled: false
+  users: 10
+  spawn_rate: 2
+  duration_s: 60
+  host: "http://localhost:8001"

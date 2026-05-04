@@ -1,0 +1,15 @@
+{"id": "t01", "prompt": "Find recent info about wheat prices.", "expected": {"tool": "web_search", "web_search": true, "crm_update": false}}
+{"id": "t02", "prompt": "Is it going to rain this week?", "expected": {"tool": "weather", "web_search": false, "location": "Lahore", "crm_update": false}}
+{"id": "t03", "prompt": "What are current fertilizer prices in Pakistan?", "expected": {"tool": "web_search", "web_search": true, "crm_update": false}}
+{"id": "t04", "prompt": "Give me irrigation tips for hot weather.", "expected": {"tool": "rag", "web_search": false, "crm_update": false}}
+{"id": "t05", "prompt": "Any new pest outbreaks this month?", "expected": {"tool": "web_search", "web_search": true, "crm_update": false}}
+{"id": "t06", "prompt": "Weather forecast for Islamabad.", "expected": {"tool": "weather", "web_search": false, "location": "Islamabad", "crm_update": false}}
+{"id": "t07", "prompt": "Latest news on locust invasion in Punjab.", "expected": {"tool": "web_search", "web_search": true, "crm_update": false}}
+{"id": "t08", "prompt": "Seven day forecast for Faisalabad farm.", "expected": {"tool": "weather", "web_search": false, "location": "Faisalabad", "crm_update": false}}
+{"id": "t09", "prompt": "Current market rate for rice in Lahore?", "expected": {"tool": "web_search", "web_search": true, "crm_update": false}}
+{"id": "t10", "prompt": "How many hours of sunlight does wheat need?", "expected": {"tool": "rag", "web_search": false, "crm_update": false}}
+{"id": "crm01", "prompt": "My name is Ahmed Khan.", "expected": {"tool": "crm", "web_search": false, "crm_update": true, "crm_field": "name", "crm_value": "Ahmed Khan"}}
+{"id": "crm02", "prompt": "I am an organic farmer.", "expected": {"tool": "crm", "web_search": false, "crm_update": true, "crm_field": "farming_type", "crm_value": "Organic"}}
+{"id": "crm03", "prompt": "I am based in Faisalabad.", "expected": {"tool": "crm", "web_search": false, "crm_update": true, "crm_field": "location", "crm_value": "Faisalabad"}}
+{"id": "crm04", "prompt": "Update my profile: I grow rice commercially.", "expected": {"tool": "crm", "web_search": false, "crm_update": true, "crm_field": "farming_type", "crm_value": "Commercial"}}
+{"id": "crm05", "prompt": "What are the benefits of crop rotation?", "expected": {"tool": "rag", "web_search": false, "crm_update": false}}

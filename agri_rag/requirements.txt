@@ -13,3 +13,4 @@ python-dotenv==1.2.2
 tqdm==4.66.1
 pypdf>=4.0.0
 ddgs>=9.0.0
+aiosqlite>=0.20.0

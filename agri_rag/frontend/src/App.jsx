@@ -209,8 +209,13 @@ export default function App() {
   const [systemStatus,  setSystemStatus]  = useState({ rag: false, ollama: false });
   const [isTyping,      setIsTyping]      = useState(false);
   const [rateLimitWarn, setRateLimitWarn] = useState(false);
-  const [sessionId] = useState(() =>
-    validateSessionId(`user_${Date.now()}_${Math.random().toString(36).slice(2,9)}`));
+  const [sessionId] = useState(() => {
+    const stored = localStorage.getItem('agribot_session_id');
+    if (stored && /^[a-zA-Z0-9_-]+$/.test(stored) && stored.length <= 64) return stored;
+    const fresh = `user_${Date.now()}_${Math.random().toString(36).slice(2, 9)}`;
+    localStorage.setItem('agribot_session_id', fresh);
+    return fresh;
+  });
 
   // Upload state
   const [uploadFiles,  setUploadFiles]  = useState([]);
@@ -227,6 +232,13 @@ export default function App() {
 
   // Web search toggle
   const [webSearchOn, setWebSearchOn] = useState(false);
+
+  // CRM state
+  const [crmProfile,     setCrmProfile]     = useState(null);
+  const [crmHistory,     setCrmHistory]     = useState([]);
+  const [crmName,        setCrmName]        = useState('');
+  const [crmFarmingType, setCrmFarmingType] = useState('');
+  const [showHistory,    setShowHistory]    = useState(false);
 
   const endRef   = useRef(null);
   const inputRef = useRef(null);
@@ -271,6 +283,61 @@ export default function App() {
       setSystemStatus({ rag: false, ollama: false });
     }
   };
+
+  // ── CRM ──────────────────────────────────────────────────────────────────
+  const loadCRM = useCallback(async () => {
+    try {
+      const [pRes, hRes] = await Promise.all([
+        fetch(`${API_BASE}/api/crm/profile/${sessionId}`, {
+          headers: { Authorization: `Bearer ${API_KEY}` },
+          signal: AbortSignal.timeout(5_000),
+        }),
+        fetch(`${API_BASE}/api/crm/history/${sessionId}?limit=8`, {
+          headers: { Authorization: `Bearer ${API_KEY}` },
+          signal: AbortSignal.timeout(5_000),
+        }),
+      ]);
+      if (pRes.ok) {
+        const p = await pRes.json();
+        setCrmProfile(p);
+        setCrmName(p.name || '');
+        setCrmFarmingType(p.farming_type || '');
+      }
+      if (hRes.ok) {
+        const h = await hRes.json();
+        setCrmHistory(h.history || []);
+      }
+    } catch { /* non-fatal */ }
+  }, [sessionId]);
+
+  const saveProfile = useCallback(async (updates) => {
+    try {
+      const res = await fetch(`${API_BASE}/api/crm/profile/${sessionId}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${API_KEY}` },
+        body: JSON.stringify(updates),
+        signal: AbortSignal.timeout(5_000),
+      });
+      if (res.ok) {
+        const p = await res.json();
+        setCrmProfile(p);
+      }
+    } catch { /* non-fatal */ }
+  }, [sessionId]);
+
+  const clearCRMHistory = useCallback(async () => {
+    try {
+      await fetch(`${API_BASE}/api/crm/history/${sessionId}`, {
+        method: 'DELETE',
+        headers: { Authorization: `Bearer ${API_KEY}` },
+        signal: AbortSignal.timeout(5_000),
+      });
+      setCrmHistory([]);
+      setCrmProfile(prev => prev ? { ...prev, total_queries: 0, preferred_topics: [] } : null);
+    } catch { /* non-fatal */ }
+  }, [sessionId]);
+
+  useEffect(() => { loadCRM(); }, [loadCRM]);
 
   // ── Auto-resize textarea ─────────────────────────────────────────────────
   const handleInputChange = (e) => {
@@ -405,6 +472,7 @@ export default function App() {
             ));
             setIsTyping(false);
             setLoading(false);
+            setTimeout(loadCRM, 400);
             return;
 
           } else if (d.type === 'error') {
@@ -455,7 +523,7 @@ export default function App() {
       setIsTyping(false);
       setLoading(false);
     }
-  }, [loading, sessionId]);
+  }, [loading, sessionId, loadCRM]);
 
   const handleSend = () => send(input);
 
@@ -694,6 +762,88 @@ export default function App() {
 
         {/* Sidebar */}
         <aside className="sidebar">
+
+          {/* ── CRM Profile ── */}
+          <div className="scard">
+            <p className="scard-ttl"><IconUser /> My Profile</p>
+
+            <div className="crm-form">
+              <input
+                className="crm-input"
+                placeholder="Your name or farm name…"
+                value={crmName}
+                onChange={e => setCrmName(e.target.value)}
+                onBlur={() => { if (crmName !== (crmProfile?.name || '')) saveProfile({ name: crmName }); }}
+              />
+              <select
+                className="crm-select"
+                value={crmFarmingType}
+                onChange={e => { setCrmFarmingType(e.target.value); saveProfile({ farming_type: e.target.value }); }}
+              >
+                <option value="">Farming type…</option>
+                {['Organic', 'Conventional', 'Mixed', 'Subsistence', 'Commercial', 'Hydroponic'].map(t => (
+                  <option key={t} value={t}>{t}</option>
+                ))}
+              </select>
+            </div>
+
+            <div className="crm-stats">
+              <div className="crm-stat">
+                <span className="crm-stat-val">{crmProfile?.total_queries ?? 0}</span>
+                <span className="crm-stat-lbl">Questions</span>
+              </div>
+              {crmProfile?.created_at && (
+                <div className="crm-stat">
+                  <span className="crm-stat-val">
+                    {new Date(crmProfile.created_at).toLocaleDateString('en', { month: 'short', day: 'numeric' })}
+                  </span>
+                  <span className="crm-stat-lbl">Since</span>
+                </div>
+              )}
+            </div>
+
+            {crmProfile?.preferred_topics?.length > 0 && (
+              <div className="crm-topics">
+                <span className="crm-topics-lbl">Top Topics</span>
+                <div className="crm-topic-chips">
+                  {crmProfile.preferred_topics.map(t => (
+                    <span key={t} className="crm-topic-chip">{t}</span>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {crmHistory.length > 0 && (
+              <>
+                <button className="crm-history-toggle" onClick={() => setShowHistory(v => !v)}>
+                  {showHistory ? '▲' : '▼'} Recent Activity ({crmHistory.length})
+                </button>
+                {showHistory && (
+                  <div className="crm-history">
+                    {[...crmHistory].reverse().map((h, i) => (
+                      <div key={i} className="crm-hist-item">
+                        <span className="crm-hist-ts">
+                          {new Date(h.ts).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
+                        </span>
+                        <span className="crm-hist-q">
+                          {h.query.length > 65 ? h.query.slice(0, 65) + '…' : h.query}
+                        </span>
+                        {h.topics?.length > 0 && (
+                          <div className="crm-hist-tags">
+                            {h.topics.slice(0, 3).map(t => (
+                              <span key={t} className="crm-hist-tag">{t}</span>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </>
+            )}
+
+            <button className="crm-clear-btn" onClick={clearCRMHistory}>Clear History</button>
+          </div>
 
           <div className="scard">
             <p className="scard-ttl">System Status</p>

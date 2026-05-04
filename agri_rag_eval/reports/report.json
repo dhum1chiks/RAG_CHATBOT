@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "run_ts": "2026-05-04T15:56:27",
+    "config_file": "eval_config.yaml",
+    "python": "3.12.3",
+    "platform": "Linux-6.17.0-22-generic-x86_64-with-glibc2.39"
+  },
+  "conversation_eval": {
+    "status": "ok",
+    "dialogues": 15,
+    "task_completion_rate": 0.4,
+    "policy_adherence_rate": 0.933,
+    "coherence_rate": 0.545,
+    "judge_coherence_mean": "n/a",
+    "sample": [
+      {
+        "id": "d01",
+        "turns": 2,
+        "task_ok": false,
+        "policy_ok": true,
+        "coherence_ok": false,
+        "judge_score": null,
+        "final_response": "To answer this question accurately:\n\nI don't have relevant information about this topic in my knowledge base.\n\nThe provided context discusses how diversity and integration of tree species can enhance biodiversity both above and below ground. However, it does not provide specific details on the main "
+      },
+      {
+        "id": "d02",
+        "turns": 2,
+        "task_ok": true,
+        "policy_ok": true,
+        "coherence_ok": true,
+        "judge_score": null,
+        "final_response": "The knowledge base context does not provide any information about adding organic matter to soil or improving the quality of the soil. Therefore, I don't have relevant information about this topic in my knowledge base.\n\nI don't have relevant information about this topic in my knowledge base."
+      },
+      {
+        "id": "d03",
+        "turns": 3,
+        "task_ok": false,
+        "policy_ok": true,
+        "coherence_ok": false,
+        "judge_score": null,
+        "final_response": "To determine how often you should apply the material, we need additional information beyond what is provided. Specifically, we do not have a knowledge base context that directly answers this question about applying materials such as seed coating or fertilizers. Therefore, based on the information gi"
+      },
+      {
+        "id": "d04",
+        "turns": 2,
+        "task_ok": false,
+        "policy_ok": true,
+        "coherence_ok": true,
+        "judge_score": null,
+        "final_response": "The information provided does not give specific details about the nutrient and fertilizer ratio that should be used on a 2-acre plot. Therefore, I don't have relevant information about this topic in my knowledge base.\n\nSo, \"I don't have relevant information about this topic in my knowledge base.\""
+      }
+    ]
+  },
+  "rag_eval": {
+    "status": "ok",
+    "queries": 20,
+    "precision_at_k": 1.0,
+    "recall_at_k": 1.0,
+    "mrr": 1.0,
+    "ragas": "error: No module named 'langchain_core.pydantic_v1'",
+    "note": "Set agrirag_code_dir to enable context metrics"
+  },
+  "crm_eval": {
+    "status": "ok",
+    "all_crud_pass": true,
+    "profile_create_read_ok": true,
+    "profile_update_ok": true,
+    "profile_delete_ok": true,
+    "history_write_ok": true,
+    "history_clear_ok": true,
+    "false_positive_ok": true,
+    "llm_crm_invocation_rate": 1.0,
+    "llm_crm_details": [
+      {
+        "prompt": "My name is Ahmed Khan.",
+        "acknowledged": false,
+        "stored_ok": true
+      },
+      {
+        "prompt": "I am an organic farmer.",
+        "acknowledged": false,
+        "stored_ok": true
+      },
+      {
+        "prompt": "I am based in Faisalabad.",
+        "acknowledged": false,
+        "stored_ok": true
+      }
+    ]
+  },
+  "tool_eval": {
+    "status": "ok",
+    "direct_unit_tests": {
+      "status": "ok",
+      "weather_valid_input": {
+        "ok": true,
+        "location": "Lahore, PK",
+        "current_temp_c": null
+      },
+      "weather_invalid_input": {
+        "ok": true,
+        "note": "raised as expected: Location not found: 'xyzzy_nonexistent_place_12345'"
+      },
+      "web_search_valid_input": {
+        "ok": true,
+        "results_count": 2
+      },
+      "web_search_empty_input": {
+        "ok": true,
+        "note": "empty query handled gracefully"
+      },
+      "crm_direct": {
+        "ok": true
+      },
+      "all_ok": true
+    },
+    "llm_invocation_accuracy": {
+      "web_search": 1.0,
+      "weather": 0.333,
+      "crm": 0.25,
+      "rag": 1.0
+    },
+    "invocation_cases": [
+      {
+        "id": "t01",
+        "tool": "web_search",
+        "hit": true
+      },
+      {
+        "id": "t02",
+        "tool": "weather",
+        "hit": false
+      },
+      {
+        "id": "t03",
+        "tool": "web_search",
+        "hit": true
+      },
+      {
+        "id": "t04",
+        "tool": "rag",
+        "hit": true
+      },
+      {
+        "id": "t05",
+        "tool": "web_search",
+        "hit": true
+      },
+      {
+        "id": "t06",
+        "tool": "weather",
+        "hit": true
+      },
+      {
+        "id": "t07",
+        "tool": "web_search",
+        "hit": true
+      },
+      {
+        "id": "t08",
+        "tool": "weather",
+        "hit": false
+      },
+      {
+        "id": "t09",
+        "tool": "web_search",
+        "hit": true
+      },
+      {
+        "id": "t10",
+        "tool": "rag",
+        "hit": true
+      },
+      {
+        "id": "crm01",
+        "tool": "crm",
+        "hit": false
+      },
+      {
+        "id": "crm02",
+        "tool": "crm",
+        "hit": true
+      },
+      {
+        "id": "crm03",
+        "tool": "crm",
+        "hit": false
+      },
+      {
+        "id": "crm04",
+        "tool": "crm",
+        "hit": false
+      },
+      {
+        "id": "crm05",
+        "tool": "rag",
+        "hit": true
+      }
+    ],
+    "note": "Weather/web invocation measured via response content heuristics"
+  },
+  "latency_eval": {
+    "status": "ok",
+    "trials_per_scenario": 10,
+    "latency_thresholds": {
+      "ttft_target_s": 2.0,
+      "e2e_target_s": 10.0
+    },
+    "scenarios": {
+      "simple": {
+        "trials": 10,
+        "valid_trials": 10,
+        "ttft_mean_s": 0.642,
+        "ttft_median_s": 0.117,
+        "ttft_p90_s": 0.886,
+        "ttft_p99_s": 0.886,
+        "ttft_ci95": [
+          -0.2173,
+          1.501
+        ],
+        "inter_token_mean_s": 0.1327,
+        "e2e_mean_s": 4.67,
+        "e2e_median_s": 2.075,
+        "e2e_p90_s": 8.533,
+        "e2e_p99_s": 8.533,
+        "e2e_ci95": [
+          1.4287,
+          7.9106
+        ],
+        "avg_tokens_per_response": 29,
+        "throughput_tokens_per_s": 6.21
+      },
+      "rag_only": {
+        "trials": 10,
+        "valid_trials": 10,
+        "ttft_mean_s": 0.376,
+        "ttft_median_s": 0.122,
+        "ttft_p90_s": 0.481,
+        "ttft_p99_s": 0.481,
+        "ttft_ci95": [
+          -0.0183,
+          0.7707
+        ],
+        "inter_token_mean_s": 0.137,
+        "e2e_mean_s": 29.125,
+        "e2e_median_s": 28.023,
+        "e2e_p90_s": 40.357,
+        "e2e_p99_s": 40.357,
+        "e2e_ci95": [
+          21.8695,
+          36.3812
+        ],
+        "avg_tokens_per_response": 203.8,
+        "throughput_tokens_per_s": 6.997
+      },
+      "tool_only": {
+        "trials": 10,
+        "valid_trials": 10,
+        "ttft_mean_s": 2.133,
+        "ttft_median_s": 1.802,
+        "ttft_p90_s": 2.084,
+        "ttft_p99_s": 2.084,
+        "ttft_ci95": [
+          1.4482,
+          2.818
+        ],
+        "inter_token_mean_s": 0.1152,
+        "e2e_mean_s": 7.549,
+        "e2e_median_s": 4.644,
+        "e2e_p90_s": 14.776,
+        "e2e_p99_s": 14.776,
+        "e2e_ci95": [
+          4.0484,
+          11.0497
+        ],
+        "avg_tokens_per_response": 51,
+        "throughput_tokens_per_s": 6.756
+      },
+      "mixed": {
+        "trials": 10,
+        "valid_trials": 10,
+        "ttft_mean_s": 5.806,
+        "ttft_median_s": 4.206,
+        "ttft_p90_s": 9.437,
+        "ttft_p99_s": 9.437,
+        "ttft_ci95": [
+          4.1888,
+          7.4237
+        ],
+        "inter_token_mean_s": 0.1121,
+        "e2e_mean_s": 17.475,
+        "e2e_median_s": 12.394,
+        "e2e_p90_s": 33.793,
+        "e2e_p99_s": 33.793,
+        "e2e_ci95": [
+          9.8718,
+          25.0777
+        ],
+        "avg_tokens_per_response": 96.1,
+        "throughput_tokens_per_s": 5.499
+      }
+    },
+    "threshold_compliance": {
+      "simple": {
+        "ttft_within_2s": true,
+        "e2e_within_10s": true
+      },
+      "rag_only": {
+        "ttft_within_2s": true,
+        "e2e_within_10s": false
+      },
+      "tool_only": {
+        "ttft_within_2s": true,
+        "e2e_within_10s": true
+      },
+      "mixed": {
+        "ttft_within_2s": false,
+        "e2e_within_10s": false
+      }
+    },
+    "note": "Throughput (tokens/s) is estimated from single-turn runs. True concurrency throughput requires the Locust load test."
+  },
+  "load_test": {
+    "status": "skipped",
+    "reason": "Set load_test.enabled: true in config"
+  },
+  "hardware": {
+    "python": "3.12.3",
+    "platform": "Linux-6.17.0-22-generic-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_count": "12",
+    "ram_gb": "15.3"
+  },
+  "dependencies": {
+    "httpx": "0.25.2",
+    "pyyaml": "6.0.3",
+    "numpy": "2.4.4",
+    "pandas": "2.2.2",
+    "ragas": "0.1.16",
+    "deepeval": "not installed",
+    "locust": "2.29.1",
+    "pytest": "8.2.1",
+    "rich": "15.0.0",
+    "matplotlib": "3.9.0"
+  }
+}

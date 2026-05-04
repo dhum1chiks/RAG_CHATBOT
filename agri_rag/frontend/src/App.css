@@ -995,6 +995,120 @@ textarea { font-family: inherit; }
 }
 .ws-toggle.ws-on svg { stroke: var(--amber); }
 
+/* ── CRM Profile ─────────────────────────────────────────── */
+.crm-form {
+  display: flex; flex-direction: column; gap: 7px;
+  margin-bottom: 12px;
+}
+
+.crm-input,
+.crm-select {
+  width: 100%;
+  background: var(--s3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-s);
+  padding: 7px 11px;
+  font-size: 0.75rem; color: var(--t1);
+  outline: none; font-family: inherit;
+  transition: border-color .15s, box-shadow .15s;
+}
+.crm-input::placeholder { color: var(--t3); }
+.crm-input:focus,
+.crm-select:focus {
+  border-color: rgba(74,222,128,0.35);
+  box-shadow: 0 0 0 2px rgba(74,222,128,0.06);
+}
+.crm-select {
+  appearance: none; cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238892b0' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 28px;
+}
+.crm-select option { background: var(--s2s); color: var(--t1); }
+
+.crm-stats { display: flex; gap: 8px; margin-top: 10px; }
+.crm-stat {
+  display: flex; flex-direction: column; align-items: center;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 9px; padding: 8px 10px;
+  flex: 1; text-align: center;
+}
+.crm-stat-val {
+  font-size: 1rem; font-weight: 800;
+  background: linear-gradient(135deg, var(--green), var(--teal));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+}
+.crm-stat-lbl {
+  font-size: 0.59rem; color: var(--t3);
+  text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px;
+}
+
+.crm-topics { margin-top: 11px; }
+.crm-topics-lbl {
+  display: block;
+  font-size: 0.63rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--t3); margin-bottom: 6px;
+}
+.crm-topic-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.crm-topic-chip {
+  font-size: 0.68rem;
+  background: rgba(192,132,252,0.08);
+  border: 1px solid rgba(192,132,252,0.22);
+  border-radius: 20px; padding: 2px 9px;
+  color: var(--purple); text-transform: capitalize;
+}
+
+.crm-history-toggle {
+  width: 100%; margin-top: 10px;
+  background: var(--glass); border: 1px solid var(--border);
+  border-radius: var(--r-s); color: var(--t2);
+  font-size: 0.71rem; padding: 6px 10px;
+  cursor: pointer; text-align: left;
+  transition: background .15s, color .15s;
+}
+.crm-history-toggle:hover { background: var(--glass2); color: var(--t1); }
+
+.crm-history {
+  display: flex; flex-direction: column;
+  gap: 6px; margin-top: 7px;
+  max-height: 180px; overflow-y: auto;
+}
+.crm-history::-webkit-scrollbar { width: 3px; }
+.crm-history::-webkit-scrollbar-thumb { background: var(--s4); border-radius: 2px; }
+
+.crm-hist-item {
+  padding: 7px 9px;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  animation: fade-in-up .18s ease-out;
+}
+.crm-hist-ts { display: block; font-size: 0.6rem; color: var(--t3); margin-bottom: 3px; }
+.crm-hist-q  { display: block; font-size: 0.72rem; color: var(--t2); line-height: 1.4; }
+.crm-hist-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+.crm-hist-tag {
+  font-size: 0.61rem;
+  background: rgba(96,165,250,0.08);
+  border: 1px solid rgba(96,165,250,0.18);
+  border-radius: 5px; padding: 1px 6px;
+  color: var(--blue); text-transform: capitalize;
+}
+
+.crm-clear-btn {
+  width: 100%; margin-top: 10px;
+  background: none; border: 1px solid var(--border);
+  border-radius: var(--r-s); color: var(--t3);
+  font-size: 0.7rem; padding: 5px 10px;
+  cursor: pointer; transition: color .15s, border-color .15s;
+}
+.crm-clear-btn:hover { color: var(--red); border-color: var(--red-bd); }
+
 /* ── Web search badge ────────────────────────────────────── */
 .web-badge {
   display: inline-flex; align-items: center; gap: 3px;

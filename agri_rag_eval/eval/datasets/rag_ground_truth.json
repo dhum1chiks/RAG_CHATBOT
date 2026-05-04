@@ -1,0 +1,223 @@
+{
+  "note": "Fill relevant_chunk_ids with annotated chunk IDs from your ChromaDB index.",
+  "queries": [
+    {
+      "id": "q01",
+      "query": "What are cover crops?",
+      "relevant_chunk_ids": [
+        "Cover_crop_chunk0004",
+        "Cover_crop_chunk0007",
+        "Cover_Crops_chunk0001",
+        "Cover_crop_chunk0003",
+        "Cover_crop_chunk0005"
+      ]
+    },
+    {
+      "id": "q02",
+      "query": "How to manage wheat rust?",
+      "relevant_chunk_ids": [
+        "qa_003_chunk0000",
+        "qa_003_chunk0001",
+        "Rust_(fungus)_chunk0005",
+        "Rust_(fungus)_chunk0004"
+      ]
+    },
+    {
+      "id": "q03",
+      "query": "Best practices for soil health?",
+      "relevant_chunk_ids": [
+        "Urban_agriculture_chunk0013",
+        "Poultry_Basics_chunk0000",
+        "Soil_conservation_chunk0001",
+        "Urban_agriculture_chunk0012",
+        "Urban_agriculture_chunk0014"
+      ]
+    },
+    {
+      "id": "q04",
+      "query": "Irrigation methods for rice",
+      "relevant_chunk_ids": [
+        "Rice_chunk0002",
+        "Irrigation_chunk0003",
+        "Irrigation_chunk0000",
+        "Rice_chunk0001",
+        "Rice_chunk0003"
+      ]
+    },
+    {
+      "id": "q05",
+      "query": "How to compost manure safely?",
+      "relevant_chunk_ids": [
+        "qa_010_chunk0000",
+        "Manure_Management_chunk0002",
+        "Compost_chunk0004",
+        "qa_010_chunk0001",
+        "Manure_Management_chunk0001"
+      ]
+    },
+    {
+      "id": "q06",
+      "query": "Preventing pests in tomatoes",
+      "relevant_chunk_ids": [
+        "Whitefly_chunk0005",
+        "qa_011_chunk0001",
+        "Pesticide_chunk0000",
+        "Whitefly_chunk0004",
+        "qa_011_chunk0000"
+      ]
+    },
+    {
+      "id": "q07",
+      "query": "Corn yield improvement tips",
+      "relevant_chunk_ids": [
+        "Maize_chunk0005",
+        "Maize_chunk0000",
+        "Rye_chunk0004",
+        "Maize_chunk0004",
+        "Maize_chunk0006"
+      ]
+    },
+    {
+      "id": "q08",
+      "query": "Organic farming benefits",
+      "relevant_chunk_ids": [
+        "Organic_farming_chunk0017",
+        "Organic_farming_chunk0011",
+        "Organic_farming_chunk0003",
+        "Organic_farming_chunk0016",
+        "Organic_farming_chunk0018"
+      ]
+    },
+    {
+      "id": "q09",
+      "query": "Crop rotation strategies",
+      "relevant_chunk_ids": [
+        "Sustainable_agriculture_chunk0012",
+        "Crop_rotation_chunk0007",
+        "Crop_rotation_chunk0003",
+        "Sustainable_agriculture_chunk0011",
+        "Sustainable_agriculture_chunk0013"
+      ]
+    },
+    {
+      "id": "q10",
+      "query": "Managing drought stress in wheat",
+      "relevant_chunk_ids": [
+        "Wheat_chunk0001",
+        "Drought_chunk0001",
+        "Drought_chunk0005",
+        "Wheat_chunk0000",
+        "Wheat_chunk0002"
+      ]
+    },
+    {
+      "id": "q11",
+      "query": "Fertilizer application timing",
+      "relevant_chunk_ids": [
+        "Fertigation_chunk0001",
+        "qa_005_chunk0000",
+        "Wheat_chunk0008",
+        "Fertigation_chunk0000",
+        "Fertigation_chunk0002"
+      ]
+    },
+    {
+      "id": "q12",
+      "query": "Disease control in potatoes",
+      "relevant_chunk_ids": [
+        "Whitefly_chunk0003",
+        "Monoculture_chunk0005",
+        "Aphid_chunk0010",
+        "Whitefly_chunk0002",
+        "Whitefly_chunk0004"
+      ]
+    },
+    {
+      "id": "q13",
+      "query": "Cover crop termination methods",
+      "relevant_chunk_ids": [
+        "Cover_Crops_chunk0001",
+        "Cover_Crops_chunk0000",
+        "Cover_crop_chunk0003",
+        "Cover_Crops_chunk0002",
+        "Cover_crop_chunk0002"
+      ]
+    },
+    {
+      "id": "q14",
+      "query": "Soil pH adjustment practices",
+      "relevant_chunk_ids": [
+        "Soil_pH_chunk0000",
+        "Soil_pH_chunk0005",
+        "Soil_pH_chunk0007",
+        "Soil_pH_chunk0001",
+        "Soil_pH_chunk0004"
+      ]
+    },
+    {
+      "id": "q15",
+      "query": "Weed management in maize",
+      "relevant_chunk_ids": [
+        "Maize_chunk0000",
+        "Maize_chunk0008",
+        "Cover_crop_chunk0004",
+        "Maize_chunk0001",
+        "Maize_chunk0007"
+      ]
+    },
+    {
+      "id": "q16",
+      "query": "Irrigation scheduling basics",
+      "relevant_chunk_ids": [
+        "Irrigation_chunk0007",
+        "Irrigation_chunk0000",
+        "qa_002_chunk0000",
+        "Irrigation_chunk0006",
+        "Irrigation_chunk0008"
+      ]
+    },
+    {
+      "id": "q17",
+      "query": "Integrated pest management",
+      "relevant_chunk_ids": [
+        "qa_011_chunk0000",
+        "Integrated_pest_management_chunk0006",
+        "Integrated_pest_management_chunk0000",
+        "qa_011_chunk0001",
+        "Integrated_pest_management_chunk0005"
+      ]
+    },
+    {
+      "id": "q18",
+      "query": "Reducing nitrogen leaching",
+      "relevant_chunk_ids": [
+        "Fertigation_chunk0002",
+        "qa_005_chunk0001",
+        "Organic_farming_chunk0015",
+        "Fertigation_chunk0001",
+        "qa_005_chunk0000"
+      ]
+    },
+    {
+      "id": "q19",
+      "query": "Seed treatment benefits",
+      "relevant_chunk_ids": [
+        "Seed_treatment_chunk0000",
+        "qa_017_chunk0001",
+        "qa_017_chunk0000",
+        "Seed_treatment_chunk0001"
+      ]
+    },
+    {
+      "id": "q20",
+      "query": "Post-harvest storage tips",
+      "relevant_chunk_ids": [
+        "FAO_Fertilizer_Use_chunk0023",
+        "FAO_Food_Safety_chunk0034",
+        "Harvest_chunk0000",
+        "FAO_Fertilizer_Use_chunk0022",
+        "FAO_Fertilizer_Use_chunk0024"
+      ]
+    }
+  ]
+}

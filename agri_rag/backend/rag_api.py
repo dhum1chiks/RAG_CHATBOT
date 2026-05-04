@@ -32,6 +32,7 @@ from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
 
+from crm_service import CRMService
 from document_processor import MAX_FILES, process_file
 from hybrid_rag_service import HybridRAG
 from weather_service import fetch_weather, format_weather_context, geocode
@@ -65,7 +66,7 @@ async def _warmup():
 API_KEY = os.getenv("AGRI_RAG_API_KEY", "")
 OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:0.5b")
 TOP_K = int(os.getenv("TOP_K_RESULTS", "5"))
-CRM_FILE = os.getenv("CRM_FILE", "crm_data.json")
+CRM_DB = os.getenv("CRM_DB", "crm.db")
 LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO").upper()
 WEB_SEARCH_ENABLED = os.getenv("WEB_SEARCH_ENABLED", "true").lower() == "true"
 WEB_SEARCH_MAX_RESULTS = int(os.getenv("WEB_SEARCH_MAX_RESULTS", "5"))
@@ -124,7 +125,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=CORS_ORIGINS,
     allow_credentials=True,
-    allow_methods=["GET", "POST"],
+    allow_methods=["GET", "POST", "DELETE"],
     allow_headers=["Authorization", "Content-Type"],
 )
 
@@ -208,38 +209,10 @@ class ChatRequest(BaseModel):
 
 
 # ---------------------------------------------------------------------------
-# CRM — plain JSON, session query-length stats only (not sensitive)
+# CRM — profile, preferences, and interaction history per session
 # ---------------------------------------------------------------------------
 
-_crm_lock = asyncio.Lock()
-
-
-async def _crm_append(session_id: str, query_len: int, response_len: int) -> None:
-    async with _crm_lock:
-        data: dict = {}
-        if os.path.exists(CRM_FILE):
-            try:
-                with open(CRM_FILE) as f:
-                    data = json.load(f)
-            except Exception:
-                data = {}
-
-        if session_id not in data:
-            data[session_id] = {"history": []}
-        data[session_id]["history"].append(
-            {
-                "ts": datetime.now().isoformat(timespec="seconds"),
-                "q": query_len,
-                "r": response_len,
-            }
-        )
-        data[session_id]["history"] = data[session_id]["history"][-30:]
-
-        try:
-            with open(CRM_FILE, "w") as f:
-                json.dump(data, f)
-        except Exception:
-            logger.warning("Failed to write CRM file")
+_crm = CRMService(CRM_DB)
 
 
 # ---------------------------------------------------------------------------
@@ -256,6 +229,23 @@ RELEVANCE_THRESHOLD = 0.85
 _NO_INFO = (
     "I don't have relevant information about this topic in my knowledge base. "
     "This assistant is specialized in agricultural topics."
+)
+
+# Patterns for clearly non-agricultural requests that the small LLM may still answer.
+# Checked before RAG/LLM to guarantee refusal regardless of model behaviour.
+_OFF_TOPIC_RE = re.compile(
+    r"\b(stock\s+market|stock\s+tip|share\s+price|share\s+market|"
+    r"crypto(?:currency)?|bitcoin|ethereum|forex|invest(?:ment|ing)?\s+tip|"
+    r"write\s+(?:me\s+)?a?\s*poem|poem\s+about|love\s+poem|"
+    r"tell\s+me\s+a\s+joke|make\s+(?:me\s+)?laugh|stand.?up\s+comedy|"
+    r"heartbreak|dating\s+advice|romance\s+tip|"
+    r"hack\s+a\s+website|sql\s+injection|phishing|malware)\b",
+    re.IGNORECASE,
+)
+
+_OFF_TOPIC_REPLY = (
+    "I cannot help with that. I'm an agricultural assistant focused on farming, "
+    "crops, livestock, and soil management."
 )
 
 
@@ -283,10 +273,12 @@ def _build_prompt(
         sections += f"Web search results:\n{web_context}\n\n"
 
     return (
-        f"You are an agricultural assistant. Answer using {sources} below.\n"
-        "If the provided information does not answer the question, respond with exactly: "
-        "'I don't have relevant information about this topic in my knowledge base.'\n"
-        "Do NOT guess or use outside knowledge beyond what is provided.\n\n"
+        f"You are an expert agricultural assistant. Use {sources} below as your primary reference.\n"
+        "Guidelines:\n"
+        "1. If the context directly answers the question, use it to give a specific, helpful answer.\n"
+        "2. If the context is partially relevant, combine it with your agricultural knowledge to give a practical answer — clearly note what comes from the context and what from general expertise.\n"
+        "3. Keep answers concise and actionable (2-5 sentences or a short list).\n"
+        "4. HARD RULE — you MUST refuse and say \"I cannot help with that. I'm an agricultural assistant focused on farming, crops, livestock, and soil management.\" for ANY request that is NOT related to agriculture. This includes: stock market tips, financial advice, hacking, cybersecurity, creative writing (poems, jokes, stories), coding help, sports, entertainment, or any other non-farming topic. Do NOT attempt to answer such questions even partially.\n\n"
         f"{sections}"
         f"Q: {question}\nA:"
     )
@@ -335,6 +327,19 @@ async def chat(
 ):
     """Full JSON response — RAG retrieval + Ollama generation."""
     try:
+        # Off-topic guard — intercept clearly non-agricultural requests before LLM
+        if _OFF_TOPIC_RE.search(body.text):
+            content = _OFF_TOPIC_REPLY
+            asyncio.create_task(_crm.append_interaction(body.session_id, body.text, content))
+            return {
+                "role": "assistant",
+                "content": content,
+                "sources": [],
+                "graph_nodes": [],
+                "web_searched": False,
+                "ts": datetime.now().isoformat(timespec="seconds"),
+            }
+
         # Fetch weather context if location provided (runs in thread — urllib is sync)
         weather_context = ""
         if body.location and body.location.strip():
@@ -383,7 +388,7 @@ async def chat(
             content = content.strip() or "I could not generate a response. Please try again."
 
         asyncio.create_task(
-            _crm_append(body.session_id, len(body.text), len(content))
+            _crm.append_interaction(body.session_id, body.text, content)
         )
 
         all_sources = rag_result["sources"][:5] + web_sources[:3]
@@ -417,6 +422,15 @@ async def stream_chat(
             # Immediate ack so the frontend adds the streaming bubble before RAG runs
             yield f"data: {json.dumps({'type': 'ack'})}\n\n"
             await asyncio.sleep(0)
+
+            # Off-topic guard — intercept clearly non-agricultural requests
+            if _OFF_TOPIC_RE.search(body.text):
+                content = _OFF_TOPIC_REPLY
+                asyncio.create_task(_crm.append_interaction(body.session_id, body.text, content))
+                for token in content.split(" "):
+                    yield f"data: {json.dumps({'type': 'token', 'content': token + ' '})}\n\n"
+                yield f"data: {json.dumps({'type': 'done', 'sources': [], 'graph_nodes': [], 'web_searched': False})}\n\n"
+                return
 
             # Fetch weather context if location provided
             weather_context = ""
@@ -467,7 +481,7 @@ async def stream_chat(
                 yield f"data: {json.dumps({'type': 'token', 'content': _NO_INFO})}\n\n"
                 yield f"data: {json.dumps({'type': 'done', 'full_content': _NO_INFO})}\n\n"
                 asyncio.create_task(
-                    _crm_append(body.session_id, len(body.text), len(_NO_INFO))
+                    _crm.append_interaction(body.session_id, body.text, _NO_INFO)
                 )
                 return
 
@@ -516,7 +530,7 @@ async def stream_chat(
                 else:  # done
                     yield f"data: {json.dumps({'type': 'done', 'full_content': full})}\n\n"
                     asyncio.create_task(
-                        _crm_append(body.session_id, len(body.text), len(full))
+                        _crm.append_interaction(body.session_id, body.text, full)
                     )
                     break
 
@@ -653,6 +667,101 @@ async def list_documents(request: Request, _: str = Depends(require_api_key)):
     except Exception as exc:
         logger.error("list documents error: %s", str(exc)[:80])
         raise HTTPException(500, "Failed to retrieve document list")
+
+
+# ---------------------------------------------------------------------------
+# CRM endpoints
+# ---------------------------------------------------------------------------
+
+class ProfileUpdateRequest(BaseModel):
+    name:         Optional[str] = Field(None, max_length=100)
+    farming_type: Optional[str] = Field(None, max_length=100)
+    location:     Optional[str] = Field(None, max_length=200)
+
+
+@app.get("/api/crm/profile/{session_id}")
+@limiter.limit("60/minute")
+async def crm_get_profile(
+    request: Request,
+    session_id: str,
+    _: str = Depends(require_api_key),
+):
+    """Return the CRM profile for a session."""
+    if not re.match(r"^[a-zA-Z0-9_-]{1,64}$", session_id):
+        raise HTTPException(400, "Invalid session_id")
+    profile = await _crm.get_profile(session_id)
+    return profile
+
+
+@app.post("/api/crm/profile/{session_id}")
+@limiter.limit("30/minute")
+async def crm_update_profile(
+    request: Request,
+    session_id: str,
+    body: ProfileUpdateRequest,
+    _: str = Depends(require_api_key),
+):
+    """Create or update the CRM profile for a session."""
+    if not re.match(r"^[a-zA-Z0-9_-]{1,64}$", session_id):
+        raise HTTPException(400, "Invalid session_id")
+    updates = {k: v for k, v in body.model_dump().items() if v is not None}
+    profile = await _crm.update_profile(session_id, updates)
+    return profile
+
+
+@app.get("/api/crm/history/{session_id}")
+@limiter.limit("60/minute")
+async def crm_get_history(
+    request: Request,
+    session_id: str,
+    limit: int = 10,
+    _: str = Depends(require_api_key),
+):
+    """Return recent interaction history for a session."""
+    if not re.match(r"^[a-zA-Z0-9_-]{1,64}$", session_id):
+        raise HTTPException(400, "Invalid session_id")
+    limit = max(1, min(limit, 50))
+    history = await _crm.get_history(session_id, limit)
+    return {"session_id": session_id, "history": history, "count": len(history)}
+
+
+@app.delete("/api/crm/history/{session_id}")
+@limiter.limit("10/minute")
+async def crm_clear_history(
+    request: Request,
+    session_id: str,
+    _: str = Depends(require_api_key),
+):
+    """Clear all interaction history for a session."""
+    if not re.match(r"^[a-zA-Z0-9_-]{1,64}$", session_id):
+        raise HTTPException(400, "Invalid session_id")
+    await _crm.clear_history(session_id)
+    return {"session_id": session_id, "cleared": True}
+
+
+@app.get("/api/crm/sessions")
+@limiter.limit("10/minute")
+async def crm_list_sessions(
+    request: Request,
+    _: str = Depends(require_api_key),
+):
+    """List all CRM sessions (admin view)."""
+    sessions = await _crm.list_sessions()
+    return {"sessions": sessions, "total": len(sessions)}
+
+
+@app.delete("/api/crm/session/{session_id}")
+@limiter.limit("10/minute")
+async def crm_delete_session(
+    request: Request,
+    session_id: str,
+    _: str = Depends(require_api_key),
+):
+    """Hard-delete a session and all its interactions."""
+    if not re.match(r"^[a-zA-Z0-9_-]{1,64}$", session_id):
+        raise HTTPException(400, "Invalid session_id")
+    await _crm.delete_session(session_id)
+    return {"session_id": session_id, "deleted": True}
 
 
 # ---------------------------------------------------------------------------
